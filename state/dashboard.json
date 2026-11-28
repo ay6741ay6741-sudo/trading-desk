@@ -1,5 +1,5 @@
 {
- "updated": 1795897551.4812558,
+ "updated": 1795898753.5625367,
  "limits": {
   "pairs": [
    "BONK/USD",
@@ -44,7 +44,7 @@
   ]
  },
  "wallet": 980.3309607173807,
- "equity_now": 987.0918695066492,
+ "equity_now": 987.1217771464746,
  "open": [
   {
    "trade_id": 10,
@@ -1974,58 +1974,62 @@
   [
    1795897532,
    987.09
+  ],
+  [
+   1795898735,
+   987.12
   ]
  ],
  "scout": {
-  "ts": 1795897526.3540864,
+  "ts": 1795898729.8197258,
   "pairs": {
    "BONK/USD": {
     "last": 2.06e-06,
     "change_24h": -0.05069124423963123,
-    "funding": -4.11152085045e-05,
-    "open_interest": 477819800000.0
+    "funding": -6.08994869368e-05,
+    "open_interest": 477616000000.0
    },
    "WIF/USD": {
-    "last": 0.13721,
-    "change_24h": -0.018386035198168504,
+    "last": 0.13596,
+    "change_24h": -0.027328659321791293,
     "funding": 5e-05,
-    "open_interest": 23466987.0
+    "open_interest": 23370977.0
    },
    "POPCAT/USD": {
-    "last": 0.02645,
-    "change_24h": -0.04374548083875629,
+    "last": 0.0263,
+    "change_24h": -0.050541516245487306,
     "funding": 5e-05,
-    "open_interest": 9977700.0
+    "open_interest": 9973410.0
    },
    "PENGU/USD": {
-    "last": 0.00427,
-    "change_24h": -0.044101186478620824,
-    "funding": -2.88342548731e-05,
-    "open_interest": 1098897900.0
+    "last": 0.00425,
+    "change_24h": -0.04857846429370927,
+    "funding": -3.02052915124e-05,
+    "open_interest": 1098228700.0
    },
    "TRUMP/USD": {
-    "last": 0.7645,
-    "change_24h": -0.11628713443532546,
-    "funding": -0.0002879481250412,
-    "open_interest": 15328562.9
+    "last": 0.7573,
+    "change_24h": -0.12460987169113402,
+    "funding": -0.0002777382966341,
+    "open_interest": 15336622.6
    },
    "FARTCOIN/USD": {
-    "last": 0.07703,
-    "change_24h": -0.04936443292607684,
-    "funding": -7.73236947299e-05,
-    "open_interest": 20370784.0
+    "last": 0.07641,
+    "change_24h": -0.05701592002961864,
+    "funding": -9.76777380107e-05,
+    "open_interest": 20393910.0
    },
    "PNUT/USD": {
-    "last": 0.02575,
-    "change_24h": -0.05365674384417507,
-    "funding": 6.0450337242e-06,
-    "open_interest": 24998170.0
+    "last": 0.02572,
+    "change_24h": -0.054759279676589556,
+    "funding": -3.668708971e-05,
+    "open_interest": 25163770.0
    },
    "MOODENG/USD": {
-    "last": 0.028536,
-    "change_24h": -0.029783761729906266,
-    "funding": -9.52877580736e-05,
-    "open_interest": 30955270.0
+    "last": 0.02843,
+    "change_24h": -0.03338773289813679,
+    "funding": -0.0001517966378892,
+    "open_interest": 30909940.0
    }
   }
  },
@@ -3063,7 +3067,7 @@
  "reports": [
   {
    "day": "2026-11-28",
-   "text": "## 01:14 desk run\n- signal FARTCOIN/USD short @ 0.07805: **reject** (66%) - volume only 0.53x avg, trend agrees, funding neutral 0.0050%\n- signal PNUT/USD short @ 0.02644: **accept** (66%) - volume 1.55x 20-day avg, trend agrees, funding neutral 0.0040%\n- OPENED #13 PNUT/USD short $50 @ $0.02644, stop 0.0285552, target 0.0222096\n\n## 01:15 launch desk\n- LAUNCH CLOSED #197 Zhaki/USD: roi, +62.35% ($+15.59)\n- LAUNCH CLOSED #201 Memeball/USD: roi, +54.84% ($+13.71)\n- launch Memeball (5.8h old, liq $70,082): **accept** (87%) - liquidity $70,082, 1h volume 0.5x liquidity, buyers 964 vs sellers 564, momentum +10% 1h, LP 100% locked\n- LAUNCH OPENED #206 Memeball/USD $25 @ $0.000960813\n\n## 01:57 launch desk\n- launch SPSC (1.0h old, liq $26,466): **accept** (66%) - 1h volume 7.8x liquidity, buyers 2646 vs sellers 2060, momentum +411% 1h, LP 100% locked\n- LAUNCH OPENED #207 SPSC/USD $25 @ $0.000147157\n\n## 02:17 launch desk\n- launch BITCOINU (2.5h old, liq $69,078): **accept** (66%) - liquidity $69,078, 1h volume 1.3x liquidity, buyers 12065 vs sellers 3968, LP 100% locked\n- LAUNCH OPENED #208 BITCOINU/USD $25 @ $0.000934351\n\n## 02:35 launch desk\n- launch Fireball (17.4h old, liq $50,639): **accept** (66%) - liquidity $50,639, 1h volume 1.3x liquidity, buyers 3983 vs sellers 2389, LP 100% locked\n- LAUNCH OPENED #209 Fireball/USD $25 @ $0.000478235\n- launch WLFI (2.8h old, liq $36,363): **accept** (51%) - 1h volume 6.3x liquidity, buyers 3285 vs sellers 2705, momentum +6% 1h\n- LAUNCH OPENED #210 WLFI/USD $25 @ $0.000232603\n\n## 04:36 launch desk\n- LAUNCH CLOSED #207 SPSC/USD: stop_loss, -28.55% ($-7.14)\n\n## 05:58 launch desk\n- LAUNCH CLOSED #204 MoonBoy/USD: roi, +65.57% ($+16.39)\n\n## 06:38 launch desk\n- LAUNCH CLOSED #209 Fireball/USD: stop_loss, -58.85% ($-14.71)\n\n## 06:58 launch desk\n- LAUNCH CLOSED #210 WLFI/USD: roi, +54.80% ($+13.70)\n- launch MoonBoy (15.3h old, liq $90,245): **accept** (79%) - liquidity $90,245, 1h volume 1.6x liquidity, buyers 965 vs sellers 785, momentum +14% 1h\n- LAUNCH OPENED #211 MoonBoy/USD $25 @ $0.000837593\n\n## Morning brief 08:19\nNext seat: **trading_bot** (91%) - context fresh, bot running: bot trades, signal gate guards entries\n\n| pair | last | 24h | funding/8h | open interest |\n|---|---|---|---|---|\n| BONK/USD | 2.08e-06 | -5.88% | -0.0056% | 482,014,000,000 |\n| WIF/USD | 0.13979 | -1.13% | +0.0050% | 23,958,782 |\n| POPCAT/USD | 0.0271 | -2.69% | +0.0050% | 9,947,050 |\n| PENGU/USD | 0.004299 | -5.25% | +0.0050% | 1,088,121,200 |\n| TRUMP/USD | 0.7561 | -14.33% | -0.0364% | 14,572,864 |\n| FARTCOIN/USD | 0.07775 | -6.25% | +0.0050% | 20,185,201 |\n| PNUT/USD | 0.02632 | -4.46% | -0.0156% | 25,092,200 |\n| MOODENG/USD | 0.028545 | -4.03% | -0.0028% | 31,557,920 |\n\n## 08:39 launch desk\n- launch Fireball (23.5h old, liq $53,410): **accept** (87%) - liquidity $53,410, 1h volume 1.0x liquidity, buyers 1156 vs sellers 725, momentum +22% 1h, LP 100% locked\n- LAUNCH OPENED #212 Fireball/USD $25 @ $0.000517827\n\n## 09:19 desk run\n- signal PENGU/USD short @ 0.004273: **reject** (66%) - volume only 0.67x avg, trend agrees, funding neutral 0.0050%\n- signal FARTCOIN/USD short @ 0.07718: **reject** (66%) - volume only 0.24x avg, trend agrees, funding neutral 0.0050%\n\n## 09:20 launch desk\n- LAUNCH CLOSED #212 Fireball/USD: stop_loss, -28.54% ($-7.13)\n\n## 10:42 launch desk\n- launch Fireball (25.5h old, liq $50,152): **accept** (66%) - liquidity $50,152, 1h volume 1.0x liquidity, momentum +48% 1h, LP 100% locked\n- LAUNCH OPENED #213 Fireball/USD $25 @ $0.000454702\n- launch Split (22.6h old, liq $36,591): **accept** (66%) - 1h volume 1.8x liquidity, buyers 822 vs sellers 652, momentum +10% 1h, LP 99% locked\n- LAUNCH OPENED #214 Split/USD $25 @ $0.000179578\n\n## 11:01 desk run\n- signal FARTCOIN/USD short @ 0.07688: **reject** (66%) - volume only 0.19x avg, trend agrees, funding neutral 0.0050%\n\n## 11:02 launch desk\n- LAUNCH CLOSED #170 PUMPCHAN/USD: time_exit, +8.34% ($+2.08)\n- launch Artcoin (1.5h old, liq $30,421): **accept** (51%) - 1h volume 17.7x liquidity, buyers 7956 vs sellers 6347, momentum +54% 1h\n- LAUNCH OPENED #215 Artcoin/USD $25 @ $0.000173013\n\n## 11:42 launch desk\n- LAUNCH CLOSED #214 Split/USD: stop_loss, -29.99% ($-7.50)\n- launch STEADY (16.6h old, liq $46,349): **accept** (66%) - 1h volume 0.9x liquidity, buyers 559 vs sellers 411, momentum +2% 1h, LP 99% locked\n- LAUNCH OPENED #216 STEADY/USD $25 @ $0.000110292\n\n## 12:02 desk run\n- signal POPCAT/USD short @ 0.02665: **reject** (97%) - volume only 0.55x avg, against trend, funding neutral -0.0163%\n\n## 12:02 launch desk\n- LAUNCH CLOSED #211 MoonBoy/USD: roi, +52.95% ($+13.24)\n- LAUNCH CLOSED #213 Fireball/USD: stop_loss, -30.39% ($-7.60)\n- LAUNCH CLOSED #215 Artcoin/USD: stop_loss, -42.61% ($-10.65)\n- launch MoonBoy (20.4h old, liq $115,355): **accept** (51%) - liquidity $115,355, 1h volume 2.9x liquidity, momentum +54% 1h\n- LAUNCH OPENED #217 MoonBoy/USD $25 @ $0.00130694\n\n## 13:03 desk run\n- signal POPCAT/USD short @ 0.02645: **reject** (97%) - volume only 0.93x avg, against trend, funding neutral -0.0072%\n- signal FARTCOIN/USD short @ 0.07657: **reject** (66%) - volume only 0.29x avg, trend agrees, funding neutral -0.0014%\n\n## 13:03 launch desk\n- launch Artcoin (3.5h old, liq $48,568): **accept** (51%) - 1h volume 13.2x liquidity, buyers 7875 vs sellers 6347, momentum +294% 1h\n- LAUNCH OPENED #218 Artcoin/USD $25 @ $0.000392486\n\n## 13:23 launch desk\n- LAUNCH CLOSED #206 Memeball/USD: roi, +100.41% ($+25.10)\n- LAUNCH CLOSED #216 STEADY/USD: roi, +55.92% ($+13.98)\n- launch STEADY (18.3h old, liq $58,475): **accept** (66%) - liquidity $58,475, 1h volume 0.7x liquidity, momentum +11% 1h, LP 99% locked\n- LAUNCH OPENED #219 STEADY/USD $25 @ $0.000175437\n\n## 13:44 launch desk\n- LAUNCH CLOSED #208 BITCOINU/USD: stop_loss, -30.57% ($-7.64)\n\n## 14:25 launch desk\n- LAUNCH CLOSED #219 STEADY/USD: roi, +79.62% ($+19.90)\n- launch STEADY (19.3h old, liq $79,687): **accept** (87%) - liquidity $79,687, 1h volume 1.3x liquidity, buyers 785 vs sellers 652, momentum +86% 1h, LP 98% locked\n- LAUNCH OPENED #220 STEADY/USD $25 @ $0.000321483\n\n## 15:05 desk run\n- signal POPCAT/USD short @ 0.02641: **reject** (97%) - volume only 0.94x avg, against trend, funding neutral 0.0050%\n\n## 15:05 launch desk\n- LAUNCH CLOSED #218 Artcoin/USD: stop_loss, -29.88% ($-7.47)\n\n## 15:25 launch desk\n- LAUNCH CLOSED #220 STEADY/USD: stop_loss, -28.19% ($-7.05)\n- launch nelson (3.3h old, liq $51,119): **accept** (79%) - liquidity $51,119, 1h volume 8.5x liquidity, buyers 6165 vs sellers 4796, momentum +140% 1h\n- LAUNCH OPENED #221 nelson/USD $25 @ $0.000484093\n\n"
+   "text": "## 01:14 desk run\n- signal FARTCOIN/USD short @ 0.07805: **reject** (66%) - volume only 0.53x avg, trend agrees, funding neutral 0.0050%\n- signal PNUT/USD short @ 0.02644: **accept** (66%) - volume 1.55x 20-day avg, trend agrees, funding neutral 0.0040%\n- OPENED #13 PNUT/USD short $50 @ $0.02644, stop 0.0285552, target 0.0222096\n\n## 01:15 launch desk\n- LAUNCH CLOSED #197 Zhaki/USD: roi, +62.35% ($+15.59)\n- LAUNCH CLOSED #201 Memeball/USD: roi, +54.84% ($+13.71)\n- launch Memeball (5.8h old, liq $70,082): **accept** (87%) - liquidity $70,082, 1h volume 0.5x liquidity, buyers 964 vs sellers 564, momentum +10% 1h, LP 100% locked\n- LAUNCH OPENED #206 Memeball/USD $25 @ $0.000960813\n\n## 01:57 launch desk\n- launch SPSC (1.0h old, liq $26,466): **accept** (66%) - 1h volume 7.8x liquidity, buyers 2646 vs sellers 2060, momentum +411% 1h, LP 100% locked\n- LAUNCH OPENED #207 SPSC/USD $25 @ $0.000147157\n\n## 02:17 launch desk\n- launch BITCOINU (2.5h old, liq $69,078): **accept** (66%) - liquidity $69,078, 1h volume 1.3x liquidity, buyers 12065 vs sellers 3968, LP 100% locked\n- LAUNCH OPENED #208 BITCOINU/USD $25 @ $0.000934351\n\n## 02:35 launch desk\n- launch Fireball (17.4h old, liq $50,639): **accept** (66%) - liquidity $50,639, 1h volume 1.3x liquidity, buyers 3983 vs sellers 2389, LP 100% locked\n- LAUNCH OPENED #209 Fireball/USD $25 @ $0.000478235\n- launch WLFI (2.8h old, liq $36,363): **accept** (51%) - 1h volume 6.3x liquidity, buyers 3285 vs sellers 2705, momentum +6% 1h\n- LAUNCH OPENED #210 WLFI/USD $25 @ $0.000232603\n\n## 04:36 launch desk\n- LAUNCH CLOSED #207 SPSC/USD: stop_loss, -28.55% ($-7.14)\n\n## 05:58 launch desk\n- LAUNCH CLOSED #204 MoonBoy/USD: roi, +65.57% ($+16.39)\n\n## 06:38 launch desk\n- LAUNCH CLOSED #209 Fireball/USD: stop_loss, -58.85% ($-14.71)\n\n## 06:58 launch desk\n- LAUNCH CLOSED #210 WLFI/USD: roi, +54.80% ($+13.70)\n- launch MoonBoy (15.3h old, liq $90,245): **accept** (79%) - liquidity $90,245, 1h volume 1.6x liquidity, buyers 965 vs sellers 785, momentum +14% 1h\n- LAUNCH OPENED #211 MoonBoy/USD $25 @ $0.000837593\n\n## Morning brief 08:19\nNext seat: **trading_bot** (91%) - context fresh, bot running: bot trades, signal gate guards entries\n\n| pair | last | 24h | funding/8h | open interest |\n|---|---|---|---|---|\n| BONK/USD | 2.08e-06 | -5.88% | -0.0056% | 482,014,000,000 |\n| WIF/USD | 0.13979 | -1.13% | +0.0050% | 23,958,782 |\n| POPCAT/USD | 0.0271 | -2.69% | +0.0050% | 9,947,050 |\n| PENGU/USD | 0.004299 | -5.25% | +0.0050% | 1,088,121,200 |\n| TRUMP/USD | 0.7561 | -14.33% | -0.0364% | 14,572,864 |\n| FARTCOIN/USD | 0.07775 | -6.25% | +0.0050% | 20,185,201 |\n| PNUT/USD | 0.02632 | -4.46% | -0.0156% | 25,092,200 |\n| MOODENG/USD | 0.028545 | -4.03% | -0.0028% | 31,557,920 |\n\n## 08:39 launch desk\n- launch Fireball (23.5h old, liq $53,410): **accept** (87%) - liquidity $53,410, 1h volume 1.0x liquidity, buyers 1156 vs sellers 725, momentum +22% 1h, LP 100% locked\n- LAUNCH OPENED #212 Fireball/USD $25 @ $0.000517827\n\n## 09:19 desk run\n- signal PENGU/USD short @ 0.004273: **reject** (66%) - volume only 0.67x avg, trend agrees, funding neutral 0.0050%\n- signal FARTCOIN/USD short @ 0.07718: **reject** (66%) - volume only 0.24x avg, trend agrees, funding neutral 0.0050%\n\n## 09:20 launch desk\n- LAUNCH CLOSED #212 Fireball/USD: stop_loss, -28.54% ($-7.13)\n\n## 10:42 launch desk\n- launch Fireball (25.5h old, liq $50,152): **accept** (66%) - liquidity $50,152, 1h volume 1.0x liquidity, momentum +48% 1h, LP 100% locked\n- LAUNCH OPENED #213 Fireball/USD $25 @ $0.000454702\n- launch Split (22.6h old, liq $36,591): **accept** (66%) - 1h volume 1.8x liquidity, buyers 822 vs sellers 652, momentum +10% 1h, LP 99% locked\n- LAUNCH OPENED #214 Split/USD $25 @ $0.000179578\n\n## 11:01 desk run\n- signal FARTCOIN/USD short @ 0.07688: **reject** (66%) - volume only 0.19x avg, trend agrees, funding neutral 0.0050%\n\n## 11:02 launch desk\n- LAUNCH CLOSED #170 PUMPCHAN/USD: time_exit, +8.34% ($+2.08)\n- launch Artcoin (1.5h old, liq $30,421): **accept** (51%) - 1h volume 17.7x liquidity, buyers 7956 vs sellers 6347, momentum +54% 1h\n- LAUNCH OPENED #215 Artcoin/USD $25 @ $0.000173013\n\n## 11:42 launch desk\n- LAUNCH CLOSED #214 Split/USD: stop_loss, -29.99% ($-7.50)\n- launch STEADY (16.6h old, liq $46,349): **accept** (66%) - 1h volume 0.9x liquidity, buyers 559 vs sellers 411, momentum +2% 1h, LP 99% locked\n- LAUNCH OPENED #216 STEADY/USD $25 @ $0.000110292\n\n## 12:02 desk run\n- signal POPCAT/USD short @ 0.02665: **reject** (97%) - volume only 0.55x avg, against trend, funding neutral -0.0163%\n\n## 12:02 launch desk\n- LAUNCH CLOSED #211 MoonBoy/USD: roi, +52.95% ($+13.24)\n- LAUNCH CLOSED #213 Fireball/USD: stop_loss, -30.39% ($-7.60)\n- LAUNCH CLOSED #215 Artcoin/USD: stop_loss, -42.61% ($-10.65)\n- launch MoonBoy (20.4h old, liq $115,355): **accept** (51%) - liquidity $115,355, 1h volume 2.9x liquidity, momentum +54% 1h\n- LAUNCH OPENED #217 MoonBoy/USD $25 @ $0.00130694\n\n## 13:03 desk run\n- signal POPCAT/USD short @ 0.02645: **reject** (97%) - volume only 0.93x avg, against trend, funding neutral -0.0072%\n- signal FARTCOIN/USD short @ 0.07657: **reject** (66%) - volume only 0.29x avg, trend agrees, funding neutral -0.0014%\n\n## 13:03 launch desk\n- launch Artcoin (3.5h old, liq $48,568): **accept** (51%) - 1h volume 13.2x liquidity, buyers 7875 vs sellers 6347, momentum +294% 1h\n- LAUNCH OPENED #218 Artcoin/USD $25 @ $0.000392486\n\n## 13:23 launch desk\n- LAUNCH CLOSED #206 Memeball/USD: roi, +100.41% ($+25.10)\n- LAUNCH CLOSED #216 STEADY/USD: roi, +55.92% ($+13.98)\n- launch STEADY (18.3h old, liq $58,475): **accept** (66%) - liquidity $58,475, 1h volume 0.7x liquidity, momentum +11% 1h, LP 99% locked\n- LAUNCH OPENED #219 STEADY/USD $25 @ $0.000175437\n\n## 13:44 launch desk\n- LAUNCH CLOSED #208 BITCOINU/USD: stop_loss, -30.57% ($-7.64)\n\n## 14:25 launch desk\n- LAUNCH CLOSED #219 STEADY/USD: roi, +79.62% ($+19.90)\n- launch STEADY (19.3h old, liq $79,687): **accept** (87%) - liquidity $79,687, 1h volume 1.3x liquidity, buyers 785 vs sellers 652, momentum +86% 1h, LP 98% locked\n- LAUNCH OPENED #220 STEADY/USD $25 @ $0.000321483\n\n## 15:05 desk run\n- signal POPCAT/USD short @ 0.02641: **reject** (97%) - volume only 0.94x avg, against trend, funding neutral 0.0050%\n\n## 15:05 launch desk\n- LAUNCH CLOSED #218 Artcoin/USD: stop_loss, -29.88% ($-7.47)\n\n## 15:25 launch desk\n- LAUNCH CLOSED #220 STEADY/USD: stop_loss, -28.19% ($-7.05)\n- launch nelson (3.3h old, liq $51,119): **accept** (79%) - liquidity $51,119, 1h volume 8.5x liquidity, buyers 6165 vs sellers 4796, momentum +140% 1h\n- LAUNCH OPENED #221 nelson/USD $25 @ $0.000484093\n\n## 15:45 launch desk\n- launch BITCOINU (16.0h old, liq $60,650): **accept** (66%) - liquidity $60,650, 1h volume 1.0x liquidity, buyers 8817 vs sellers 6645, LP 100% locked\n- LAUNCH OPENED #222 BITCOINU/USD $25 @ $0.000680538\n\n"
   },
   {
    "day": "2026-11-27",
@@ -3095,8 +3099,8 @@
    ],
    "paper_only": true
   },
-  "wallet": 235.7077184846986,
-  "equity_now": 281.76339051248874,
+  "wallet": 210.7077184846986,
+  "equity_now": 283.5720499439823,
   "open": [
    {
     "trade_id": 217,
@@ -3112,8 +3116,8 @@
     "entry_liquidity": 115354.6,
     "stop": 0.000980205,
     "target": 0.00196041,
-    "last_price": 0.001138,
-    "last_liquidity": 108710.14
+    "last_price": 0.001011,
+    "last_liquidity": 102464.09
    },
    {
     "trade_id": 221,
@@ -3129,7 +3133,24 @@
     "entry_liquidity": 51119.29,
     "stop": 0.00036306975,
     "target": 0.0007261395,
-    "last_price": 0.0004793
+    "last_price": 0.0005714,
+    "last_liquidity": 56744.81
+   },
+   {
+    "trade_id": 222,
+    "pair": "BITCOINU/USD",
+    "mint": "ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump",
+    "url": "https://dexscreener.com/solana/g57cfxedfwpusmyurzzsjyckzykxrmu6csxfzaojgot7",
+    "is_short": false,
+    "open_rate": 0.0006805380000000001,
+    "open_ts": 1795898735.8702633,
+    "stake": 25,
+    "amount": 36735.64150716051,
+    "open_date": "2026-11-28T20:45:35.870263+00:00",
+    "entry_liquidity": 60649.54,
+    "stop": 0.0005104035,
+    "target": 0.001020807,
+    "last_price": 0.0006738
    }
   ],
   "closed": [
@@ -8142,9 +8163,121 @@
    [
     1795897551,
     281.76
+   ],
+   [
+    1795898753,
+    283.57
    ]
   ],
   "checks": [
+   {
+    "ts": 1795898753.5555618,
+    "gate": "check_launch",
+    "inputs": {
+     "mint": "GdDpHWwrRLDHR2soP75sEtqzDzY1rkATuVszAHv5pump",
+     "symbol": "Fullball",
+     "dex": "pumpswap",
+     "price": 3.257e-05,
+     "liquidity": 14359.03,
+     "fdv": 32508,
+     "vol_h1": 3264,
+     "buys_h1": 77,
+     "sells_h1": 85,
+     "chg_h1": 4.27,
+     "chg_h6": -29.45,
+     "age_h": 24.842741739816137,
+     "url": "https://dexscreener.com/solana/8rut8onctoubsjz3zqcnnsm5n9mwn99lf3zkgpzkqmv7",
+     "mint_authority": false,
+     "freeze_authority": false,
+     "rug_score": 0,
+     "lp_locked_pct": null,
+     "rug_danger": []
+    },
+    "choice": "reject",
+    "probabilities": {
+     "reject": 0.965,
+     "verify_more": 0.018,
+     "accept": 0.018
+    },
+    "confidence": 0.965,
+    "reasons": [
+     "liquidity $14,359 < $25,000"
+    ],
+    "score": null
+   },
+   {
+    "ts": 1795898753.5553293,
+    "gate": "check_launch",
+    "inputs": {
+     "mint": "CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump",
+     "symbol": "CINU",
+     "dex": "pumpswap",
+     "price": 0.0001025,
+     "liquidity": 27625.22,
+     "fdv": 102415,
+     "vol_h1": 8205,
+     "buys_h1": 27,
+     "sells_h1": 49,
+     "chg_h1": 22.03,
+     "chg_h6": -27.5,
+     "age_h": 46.333852850927244,
+     "url": "https://dexscreener.com/solana/yauaveovue4y2kpfnqht11c5jgwoyyidqazeagvgyg4",
+     "mint_authority": false,
+     "freeze_authority": false,
+     "rug_score": null,
+     "lp_locked_pct": null,
+     "rug_danger": []
+    },
+    "choice": "verify_more",
+    "probabilities": {
+     "reject": 0.018,
+     "verify_more": 0.965,
+     "accept": 0.018
+    },
+    "confidence": 0.965,
+    "reasons": [
+     "safety data unavailable"
+    ],
+    "score": null
+   },
+   {
+    "ts": 1795898753.5545306,
+    "gate": "check_launch",
+    "inputs": {
+     "mint": "ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump",
+     "symbol": "BITCOINU",
+     "dex": "pumpswap",
+     "price": 0.0006738,
+     "liquidity": 60649.54,
+     "fdv": 673734,
+     "vol_h1": 60689.69,
+     "buys_h1": 8817,
+     "sells_h1": 6645,
+     "chg_h1": 9.83,
+     "chg_h6": -28.56,
+     "age_h": 15.97218618426058,
+     "url": "https://dexscreener.com/solana/g57cfxedfwpusmyurzzsjyckzykxrmu6csxfzaojgot7",
+     "mint_authority": false,
+     "freeze_authority": false,
+     "rug_score": 1,
+     "lp_locked_pct": 100,
+     "rug_danger": []
+    },
+    "choice": "accept",
+    "probabilities": {
+     "verify_more": 0.245,
+     "reject": 0.09,
+     "accept": 0.665
+    },
+    "confidence": 0.665,
+    "reasons": [
+     "liquidity $60,650",
+     "1h volume 1.0x liquidity",
+     "buyers 8817 vs sellers 6645",
+     "LP 100% locked"
+    ],
+    "score": 4.0
+   },
    {
     "ts": 1795897551.4729924,
     "gate": "check_launch",
@@ -9476,118 +9609,6 @@
      "only 4 min old, watching"
     ],
     "score": null
-   },
-   {
-    "ts": 1795884130.955555,
-    "gate": "check_launch",
-    "inputs": {
-     "mint": "HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump",
-     "symbol": "Split",
-     "dex": "pumpswap",
-     "price": 0.000127,
-     "liquidity": 30844.18,
-     "fdv": 126926,
-     "vol_h1": 40455.32,
-     "buys_h1": 606,
-     "sells_h1": 555,
-     "chg_h1": -27.46,
-     "chg_h6": -3.23,
-     "age_h": 23.584723687238164,
-     "url": "https://dexscreener.com/solana/7zzftawgkssbpy3fbhakcipjelf7hwl3ol6fctzemmzd",
-     "mint_authority": false,
-     "freeze_authority": false,
-     "rug_score": 1,
-     "lp_locked_pct": 99.44593474541946,
-     "rug_danger": []
-    },
-    "choice": "reject",
-    "probabilities": {
-     "verify_more": 0.117,
-     "reject": 0.867,
-     "accept": 0.016
-    },
-    "confidence": 0.867,
-    "reasons": [
-     "1h volume 1.3x liquidity",
-     "dumping -27% 1h",
-     "LP 99% locked"
-    ],
-    "score": 1.0
-   },
-   {
-    "ts": 1795884130.9554274,
-    "gate": "check_launch",
-    "inputs": {
-     "mint": "CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump",
-     "symbol": "CINU",
-     "dex": "pumpswap",
-     "price": 0.0001384,
-     "liquidity": 32363.79,
-     "fdv": 138200,
-     "vol_h1": 1952.24,
-     "buys_h1": 18,
-     "sells_h1": 14,
-     "chg_h1": 11.65,
-     "chg_h6": -6.03,
-     "age_h": 42.2755570205715,
-     "url": "https://dexscreener.com/solana/yauaveovue4y2kpfnqht11c5jgwoyyidqazeagvgyg4",
-     "mint_authority": false,
-     "freeze_authority": false,
-     "rug_score": 1,
-     "lp_locked_pct": 97.54523564991514,
-     "rug_danger": []
-    },
-    "choice": "reject",
-    "probabilities": {
-     "verify_more": 0.245,
-     "reject": 0.665,
-     "accept": 0.09
-    },
-    "confidence": 0.665,
-    "reasons": [
-     "buyers 18 vs sellers 14",
-     "LP 98% locked"
-    ],
-    "score": 2.0
-   },
-   {
-    "ts": 1795884130.95529,
-    "gate": "check_launch",
-    "inputs": {
-     "mint": "F1aGWw6nDzqVYig3zpkALMgwX6PpoDRjfjoyShYdpump",
-     "symbol": "MoonGirl",
-     "dex": "pumpswap",
-     "price": 0.0001036,
-     "liquidity": 40864.14,
-     "fdv": 103460,
-     "vol_h1": 2144.41,
-     "buys_h1": 34,
-     "sells_h1": 26,
-     "chg_h1": -15.06,
-     "chg_h6": -15.06,
-     "age_h": 0.05527924279371897,
-     "url": "https://dexscreener.com/solana/atej7fwjke3wmjpase61xjsagd2histtldgf6zrvmpkr",
-     "mint_authority": false,
-     "freeze_authority": false,
-     "rug_score": 57,
-     "lp_locked_pct": 0,
-     "rug_danger": [
-      "Large Amount of LP Unlocked",
-      "Low Liquidity"
-     ]
-    },
-    "choice": "reject",
-    "probabilities": {
-     "reject": 0.965,
-     "verify_more": 0.018,
-     "accept": 0.018
-    },
-    "confidence": 0.965,
-    "reasons": [
-     "RugCheck danger: Large Amount of LP Unlocked, Low Liquidity"
-    ],
-    "score": null,
-    "final": true
    }
   ],
   "watching": 93,
