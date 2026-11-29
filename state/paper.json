@@ -1,19 +1,7 @@
 {
- "wallet": 977.1397878388041,
+ "wallet": 985.0897878388041,
  "next_id": 16,
  "open": {
-  "TRUMP/USD": {
-   "trade_id": 12,
-   "pair": "TRUMP/USD",
-   "is_short": true,
-   "open_rate": 0.8459,
-   "open_date": "2026-11-27T15:00:00+00:00",
-   "open_candle": 1795788000,
-   "stake": 50,
-   "amount": 59.10864168341411,
-   "stop": 0.913572,
-   "target": 0.710556
-  },
   "PNUT/USD": {
    "trade_id": 13,
    "pair": "PNUT/USD",
@@ -387,16 +375,45 @@
      "filled": 11961.722488038278
     }
    ]
+  },
+  {
+   "trade_id": 12,
+   "pair": "TRUMP/USD",
+   "is_short": true,
+   "open_rate": 0.8459,
+   "open_date": "2026-11-27T15:00:00+00:00",
+   "open_candle": 1795788000,
+   "stake": 50,
+   "amount": 59.10864168341411,
+   "stop": 0.913572,
+   "target": 0.710556,
+   "is_open": false,
+   "close_rate": 0.710556,
+   "close_timestamp": 1795989600000,
+   "close_date": "2026-11-29T22:00:00+00:00",
+   "close_profit": 0.159,
+   "profit_abs": 7.95,
+   "exit_reason": "roi",
+   "orders": [
+    {
+     "status": "closed",
+     "filled": 59.10864168341411
+    },
+    {
+     "status": "closed",
+     "filled": 59.10864168341411
+    }
+   ]
   }
  ],
  "last_candle": {
-  "BONK/USD": 1795982400,
-  "WIF/USD": 1795982400,
-  "POPCAT/USD": 1795982400,
-  "PENGU/USD": 1795982400,
-  "TRUMP/USD": 1795982400,
-  "FARTCOIN/USD": 1795982400,
-  "PNUT/USD": 1795982400,
-  "MOODENG/USD": 1795982400
+  "BONK/USD": 1795986000,
+  "WIF/USD": 1795986000,
+  "POPCAT/USD": 1795986000,
+  "PENGU/USD": 1795986000,
+  "TRUMP/USD": 1795986000,
+  "FARTCOIN/USD": 1795986000,
+  "PNUT/USD": 1795986000,
+  "MOODENG/USD": 1795986000
  }
 }
