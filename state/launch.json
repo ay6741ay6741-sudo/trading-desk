@@ -16,8 +16,8 @@
    "entry_liquidity": 100395.99,
    "stop": 0.0007325025000000001,
    "target": 0.0014650050000000001,
-   "last_price": 0.001001,
-   "last_liquidity": 103470.09
+   "last_price": 0.001043,
+   "last_liquidity": 105364.09
   },
   "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": {
    "trade_id": 226,
@@ -33,8 +33,8 @@
    "entry_liquidity": 63344.69,
    "stop": 0.000152712,
    "target": 0.000305424,
-   "last_price": 0.0001783,
-   "last_liquidity": 59662.93
+   "last_price": 0.0001779,
+   "last_liquidity": 59618.68
   },
   "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ": {
    "trade_id": 227,
@@ -50,8 +50,8 @@
    "entry_liquidity": 35312.61,
    "stop": 8750.95815,
    "target": 17501.9163,
-   "last_price": 11446.57,
-   "last_liquidity": 35182.49
+   "last_price": 13123.43,
+   "last_liquidity": 37691.65
   }
  },
  "closed": [
@@ -7775,27 +7775,11 @@
   }
  ],
  "watch": {
-  "8dUqZ1dwPZUF2eGAUN4UotMnnrxrxRoS7gCyctFLpump": {
-   "first_seen": 1795834306.4473057,
-   "symbol": "paired",
-   "path": [],
-   "last_check": 1795834306.4473057,
-   "last_choice": "reject",
-   "final": false
-  },
-  "BRRktKPa8m4dMrQ1fT6fLJABQjYUqLaEhPuMHxUvpump": {
-   "first_seen": 1795834306.4473057,
-   "symbol": "JEFFLE",
-   "path": [],
-   "last_check": 1795916902.4665961,
-   "last_choice": "reject",
-   "final": false
-  },
   "28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump": {
    "first_seen": 1795835511.9007566,
    "symbol": "fsjal",
    "path": [],
-   "last_check": 1795910842.347328,
+   "last_check": 1795920949.92803,
    "last_choice": "reject",
    "final": false
   },
@@ -7819,7 +7803,7 @@
    "first_seen": 1795837941.793653,
    "symbol": "NANCY",
    "path": [],
-   "last_check": 1795916902.4665961,
+   "last_check": 1795920949.92803,
    "last_choice": "reject",
    "final": false
   },
@@ -8110,9 +8094,13 @@
     [
      1795920557,
      6.444e-06
+    ],
+    [
+     1795920949,
+     6.593e-06
     ]
    ],
-   "last_check": 1795899944.9851449,
+   "last_check": 1795920949.92803,
    "last_choice": "reject",
    "first_score": 2.5,
    "first_choice": "reject",
@@ -8365,6 +8353,10 @@
     ],
     [
      1795920557,
+     1.767e-06
+    ],
+    [
+     1795920949,
      1.767e-06
     ]
    ],
@@ -8654,6 +8646,10 @@
     [
      1795920557,
      0.0001583
+    ],
+    [
+     1795920949,
+     0.0001458
     ]
    ],
    "last_check": 1795920557.3178124,
@@ -8894,6 +8890,10 @@
     [
      1795920557,
      7.292e-05
+    ],
+    [
+     1795920949,
+     7.011e-05
     ]
    ],
    "last_check": 1795919333.8265595,
@@ -8963,7 +8963,7 @@
    "first_seen": 1795861049.2543128,
    "symbol": "Mojave",
    "path": [],
-   "last_check": 1795880495.1357257,
+   "last_check": 1795920949.92803,
    "last_choice": "reject",
    "final": false
   },
@@ -9019,7 +9019,7 @@
    "first_seen": 1795869531.2743027,
    "symbol": "SLAPCAT",
    "path": [],
-   "last_check": 1795916902.4665961,
+   "last_check": 1795920949.92803,
    "last_choice": "reject",
    "final": false
   },
@@ -9198,6 +9198,10 @@
     [
      1795920557,
      1.428e-05
+    ],
+    [
+     1795920949,
+     1.402e-05
     ]
    ],
    "last_check": 1795918115.4638083,
@@ -9370,6 +9374,10 @@
     [
      1795920557,
      0.0001447
+    ],
+    [
+     1795920949,
+     0.0001411
     ]
    ],
    "last_check": 1795919333.8265595,
@@ -9383,7 +9391,7 @@
    "first_seen": 1795878044.8467002,
    "symbol": "2027",
    "path": [],
-   "last_check": 1795878044.8467002,
+   "last_check": 1795920949.92803,
    "last_choice": "reject",
    "final": false
   },
@@ -9407,7 +9415,7 @@
    "first_seen": 1795879274.1188724,
    "symbol": "WINSTON",
    "path": [],
-   "last_check": 1795908415.707602,
+   "last_check": 1795920949.92803,
    "last_choice": "reject",
    "final": false
   },
@@ -9570,6 +9578,10 @@
     [
      1795920557,
      1.97e-06
+    ],
+    [
+     1795920949,
+     2.018e-06
     ]
    ],
    "last_check": 1795904779.1131449,
@@ -9702,6 +9714,10 @@
     [
      1795920557,
      8.525e-05
+    ],
+    [
+     1795920949,
+     8.929e-05
     ]
    ],
    "last_check": 1795919333.8265595,
@@ -9747,7 +9763,7 @@
    "first_seen": 1795891435.440374,
    "symbol": "NELSON",
    "path": [],
-   "last_check": 1795898735.8702633,
+   "last_check": 1795920949.92803,
    "last_choice": "reject",
    "final": false
   },
@@ -9830,6 +9846,10 @@
     [
      1795920557,
      0.0001785
+    ],
+    [
+     1795920949,
+     0.0002108
     ]
    ],
    "last_check": 1795919333.8265595,
@@ -9994,6 +10014,10 @@
     [
      1795920557,
      1.952e-05
+    ],
+    [
+     1795920949,
+     1.746e-05
     ]
    ],
    "last_check": 1795918115.4638083,
@@ -10061,6 +10085,10 @@
     ],
     [
      1795920557,
+     1.376e-06
+    ],
+    [
+     1795920949,
      1.376e-06
     ]
    ],
@@ -10134,6 +10162,10 @@
     [
      1795920557,
      0.001001
+    ],
+    [
+     1795920949,
+     0.001043
     ]
    ],
    "last_check": 1795904779.1131449,
@@ -10178,6 +10210,10 @@
     [
      1795920557,
      0.002612
+    ],
+    [
+     1795920949,
+     0.002337
     ]
    ],
    "last_check": 1795920557.3178124,
@@ -10254,6 +10290,10 @@
     [
      1795920557,
      11446.57
+    ],
+    [
+     1795920949,
+     13123.43
     ]
    ],
    "last_check": 1795912044.897223,
@@ -10298,6 +10338,10 @@
     [
      1795920557,
      0.002729
+    ],
+    [
+     1795920949,
+     0.00286
     ]
    ],
    "last_check": 1795920557.3178124,
@@ -10311,7 +10355,7 @@
    "first_seen": 1795912044.897223,
    "symbol": "alidade",
    "path": [],
-   "last_check": 1795912044.897223,
+   "last_check": 1795920949.92803,
    "last_choice": "reject",
    "final": false
   },
@@ -10350,6 +10394,10 @@
     [
      1795920557,
      0.0001976
+    ],
+    [
+     1795920949,
+     0.0002004
     ]
    ],
    "last_check": 1795920557.3178124,
@@ -10379,7 +10427,7 @@
    "first_seen": 1795914470.2557771,
    "symbol": "twizzy",
    "path": [],
-   "last_check": 1795914470.2557771,
+   "last_check": 1795920949.92803,
    "last_choice": "reject",
    "final": false
   },
@@ -10427,7 +10475,7 @@
    "first_seen": 1795916902.4665961,
    "symbol": "HALO",
    "path": [],
-   "last_check": 1795916902.4665961,
+   "last_check": 1795920949.92803,
    "last_choice": "reject",
    "final": false
   },
@@ -10484,6 +10532,14 @@
    "symbol": "ZEN",
    "path": [],
    "last_check": 1795920557.3178124,
+   "last_choice": "reject",
+   "final": false
+  },
+  "BRRktKPa8m4dMrQ1fT6fLJABQjYUqLaEhPuMHxUvpump": {
+   "first_seen": 1795920949.92803,
+   "symbol": "JEFFLE",
+   "path": [],
+   "last_check": 1795920949.92803,
    "last_choice": "reject",
    "final": false
   }
