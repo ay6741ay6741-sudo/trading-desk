@@ -16,8 +16,8 @@
    "entry_liquidity": 100395.99,
    "stop": 0.0007325025000000001,
    "target": 0.0014650050000000001,
-   "last_price": 0.001018,
-   "last_liquidity": 104595.93
+   "last_price": 0.0009651,
+   "last_liquidity": 101763.97
   },
   "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": {
    "trade_id": 226,
@@ -33,8 +33,8 @@
    "entry_liquidity": 63344.69,
    "stop": 0.000152712,
    "target": 0.000305424,
-   "last_price": 0.0002693,
-   "last_liquidity": 73885.68
+   "last_price": 0.0002707,
+   "last_liquidity": 74102.4
   },
   "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ": {
    "trade_id": 227,
@@ -50,8 +50,8 @@
    "entry_liquidity": 35312.61,
    "stop": 8750.95815,
    "target": 17501.9163,
-   "last_price": 14851.32,
-   "last_liquidity": 40273.79
+   "last_price": 13826.72,
+   "last_liquidity": 38859.97
   }
  },
  "closed": [
@@ -7775,22 +7775,6 @@
   }
  ],
  "watch": {
-  "8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump": {
-   "first_seen": 1795853744.0601823,
-   "symbol": "USD1",
-   "path": [],
-   "last_check": 1795857386.05523,
-   "last_choice": "reject",
-   "final": false
-  },
-  "RecRFwNXRbTuDwDnvokNv5h4hLQubaDZMJwKfshpump": {
-   "first_seen": 1795853744.0601823,
-   "symbol": "MOSTO",
-   "path": [],
-   "last_check": 1795936795.7845383,
-   "last_choice": "reject",
-   "final": false
-  },
   "EqaMtkdjUAHubn2Xn3vMrCCtjz8XQZ5xVDHPn4phpump": {
    "first_seen": 1795854975.2515788,
    "symbol": "REP",
@@ -8118,6 +8102,10 @@
     [
      1795939219,
      1.799e-05
+    ],
+    [
+     1795940444,
+     1.593e-05
     ]
    ],
    "last_check": 1795939219.710429,
@@ -8155,7 +8143,7 @@
    "first_seen": 1795876815.5012264,
    "symbol": "GROKSIE",
    "path": [],
-   "last_check": 1795936795.7845383,
+   "last_check": 1795940444.9427226,
    "last_choice": "reject",
    "final": false
   },
@@ -8354,6 +8342,10 @@
     [
      1795939219,
      0.0001157
+    ],
+    [
+     1795940444,
+     0.0001203
     ]
    ],
    "last_check": 1795938000.0499942,
@@ -8391,7 +8383,7 @@
    "first_seen": 1795879274.1188724,
    "symbol": "WINSTON",
    "path": [],
-   "last_check": 1795920949.92803,
+   "last_check": 1795940444.9427226,
    "last_choice": "reject",
    "final": false
   },
@@ -8618,6 +8610,10 @@
     [
      1795939219,
      1.964e-06
+    ],
+    [
+     1795940444,
+     1.964e-06
     ]
    ],
    "last_check": 1795904779.1131449,
@@ -8814,6 +8810,10 @@
     [
      1795939219,
      7.758e-05
+    ],
+    [
+     1795940444,
+     7.156e-05
     ]
    ],
    "last_check": 1795938000.0499942,
@@ -9006,6 +9006,10 @@
     [
      1795939219,
      8.931e-05
+    ],
+    [
+     1795940444,
+     0.0001027
     ]
    ],
    "last_check": 1795938000.0499942,
@@ -9075,7 +9079,7 @@
    "first_seen": 1795898735.8702633,
    "symbol": "Fullball",
    "path": [],
-   "last_check": 1795936795.7845383,
+   "last_check": 1795940444.9427226,
    "last_choice": "reject",
    "final": false
   },
@@ -9091,7 +9095,7 @@
    "first_seen": 1795899944.9851449,
    "symbol": "WINTER",
    "path": [],
-   "last_check": 1795936795.7845383,
+   "last_check": 1795940444.9427226,
    "last_choice": "reject",
    "final": false
   },
@@ -9099,7 +9103,7 @@
    "first_seen": 1795899944.9851449,
    "symbol": "STDVI",
    "path": [],
-   "last_check": 1795936795.7845383,
+   "last_check": 1795940444.9427226,
    "last_choice": "reject",
    "final": false
   },
@@ -9234,9 +9238,13 @@
     [
      1795939219,
      1.192e-05
+    ],
+    [
+     1795940444,
+     1.293e-05
     ]
    ],
-   "last_check": 1795936795.7845383,
+   "last_check": 1795940444.9427226,
    "last_choice": "reject",
    "first_score": 3.0,
    "first_choice": "verify_more",
@@ -9365,6 +9373,10 @@
     ],
     [
      1795939219,
+     1.384e-06
+    ],
+    [
+     1795940444,
      1.384e-06
     ]
    ],
@@ -9502,6 +9514,10 @@
     [
      1795939219,
      0.001018
+    ],
+    [
+     1795940444,
+     0.0009651
     ]
    ],
    "last_check": 1795904779.1131449,
@@ -9610,6 +9626,10 @@
     [
      1795939219,
      0.003823
+    ],
+    [
+     1795940444,
+     0.004274
     ]
    ],
    "last_check": 1795939219.710429,
@@ -9750,6 +9770,10 @@
     [
      1795939219,
      14851.32
+    ],
+    [
+     1795940444,
+     13826.72
     ]
    ],
    "last_check": 1795912044.897223,
@@ -9858,6 +9882,10 @@
     [
      1795939219,
      0.003013
+    ],
+    [
+     1795940444,
+     0.003056
     ]
    ],
    "last_check": 1795939219.710429,
@@ -9974,6 +10002,10 @@
     [
      1795939219,
      0.0002234
+    ],
+    [
+     1795940444,
+     0.0002062
     ]
    ],
    "last_check": 1795939219.710429,
@@ -9995,7 +10027,7 @@
    "first_seen": 1795914470.2557771,
    "symbol": "Memeball",
    "path": [],
-   "last_check": 1795936795.7845383,
+   "last_check": 1795940444.9427226,
    "last_choice": "verify_more",
    "final": false
   },
@@ -10019,7 +10051,7 @@
    "first_seen": 1795915677.298478,
    "symbol": "fortnite2",
    "path": [],
-   "last_check": 1795935569.8975265,
+   "last_check": 1795940444.9427226,
    "last_choice": "reject",
    "final": false
   },
@@ -10067,7 +10099,7 @@
    "first_seen": 1795918115.4638083,
    "symbol": "KarenBench",
    "path": [],
-   "last_check": 1795936795.7845383,
+   "last_check": 1795940444.9427226,
    "last_choice": "verify_more",
    "final": false
   },
@@ -10075,7 +10107,7 @@
    "first_seen": 1795918115.4638083,
    "symbol": "SS",
    "path": [],
-   "last_check": 1795936795.7845383,
+   "last_check": 1795940444.9427226,
    "last_choice": "reject",
    "final": false
   },
@@ -10083,7 +10115,7 @@
    "first_seen": 1795918115.4638083,
    "symbol": "AI",
    "path": [],
-   "last_check": 1795936795.7845383,
+   "last_check": 1795940444.9427226,
    "last_choice": "reject",
    "final": false
   },
@@ -10228,6 +10260,14 @@
    "symbol": "POD",
    "path": [],
    "last_check": 1795939219.710429,
+   "last_choice": "reject",
+   "final": false
+  },
+  "28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump": {
+   "first_seen": 1795940444.9427226,
+   "symbol": "fsjal",
+   "path": [],
+   "last_check": 1795940444.9427226,
    "last_choice": "reject",
    "final": false
   }
