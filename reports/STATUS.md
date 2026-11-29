@@ -1,13 +1,13 @@
 # Paper desk status
-Updated 2026-11-29 04:01 (New York). Paper money only.
+Updated 2026-11-29 04:21 (New York). Paper money only.
 
 Wallet: **$979.50** (-20.50 USD, -2.05%) - 10 closed trades, 0 wins
 
 ## Open trades
-- #11 BONK/USD short @ 2.11e-06, now 2.03e-06 (+3.79%), stop 2.2788e-06, target 1.7724e-06
-- #12 TRUMP/USD short @ 0.8459, now 0.7414 (+12.35%), stop 0.913572, target 0.710556
-- #13 PNUT/USD short @ 0.02644, now 0.02564 (+3.03%), stop 0.0285552, target 0.0222096
-- #14 PENGU/USD short @ 0.00418, now 0.004234 (-1.29%), stop 0.0045144, target 0.0035112
+- #11 BONK/USD short @ 2.11e-06, now 2.02e-06 (+4.27%), stop 2.2788e-06, target 1.7724e-06
+- #12 TRUMP/USD short @ 0.8459, now 0.7406 (+12.45%), stop 0.913572, target 0.710556
+- #13 PNUT/USD short @ 0.02644, now 0.02557 (+3.29%), stop 0.0285552, target 0.0222096
+- #14 PENGU/USD short @ 0.00418, now 0.004191 (-0.26%), stop 0.0045144, target 0.0035112
 
 ## Last 10 closed
 - #10 WIF/USD long 2026-11-28T21:00: exit_signal, -1.66%
