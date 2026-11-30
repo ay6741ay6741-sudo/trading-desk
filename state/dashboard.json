@@ -1,5 +1,5 @@
 {
- "updated": 1796068456.2740755,
+ "updated": 1796069708.9140038,
  "limits": {
   "pairs": [
    "BONK/USD",
@@ -44,7 +44,7 @@
   ]
  },
  "wallet": 985.0897878388041,
- "equity_now": 984.6428455313576,
+ "equity_now": 984.5165053896943,
  "open": [
   {
    "trade_id": 13,
@@ -2586,58 +2586,62 @@
   [
    1796067262,
    984.64
+  ],
+  [
+   1796069697,
+   984.52
   ]
  ],
  "scout": {
-  "ts": 1796067254.5692096,
+  "ts": 1796069689.4781873,
   "pairs": {
    "BONK/USD": {
-    "last": 2.09e-06,
-    "change_24h": -0.004761904761904745,
-    "funding": -0.0001756525672053,
-    "open_interest": 478246800000.0
+    "last": 2.07e-06,
+    "change_24h": 0.0,
+    "funding": -0.0001466525513386,
+    "open_interest": 474597900000.0
    },
    "WIF/USD": {
-    "last": 0.13679,
-    "change_24h": -0.0153325655053268,
+    "last": 0.13567,
+    "change_24h": -0.015528626369639142,
     "funding": 5e-05,
-    "open_interest": 24756570.0
+    "open_interest": 24811117.0
    },
    "POPCAT/USD": {
-    "last": 0.02666,
-    "change_24h": -0.025940811107051487,
-    "funding": -0.0001502159157442,
-    "open_interest": 9276920.0
+    "last": 0.02655,
+    "change_24h": -0.015937731653076326,
+    "funding": -8.03384207558e-05,
+    "open_interest": 9297290.0
    },
    "PENGU/USD": {
-    "last": 0.004349,
-    "change_24h": -0.022257194244604372,
+    "last": 0.00432,
+    "change_24h": -0.017735334242837686,
     "funding": 5e-05,
-    "open_interest": 1093535300.0
+    "open_interest": 1135235100.0
    },
    "TRUMP/USD": {
-    "last": 0.7386,
-    "change_24h": 0.011919441019317745,
-    "funding": -0.0001874979053303,
-    "open_interest": 15324574.7
+    "last": 0.7433,
+    "change_24h": 0.03740404745289583,
+    "funding": -0.0001597769900745,
+    "open_interest": 15086810.9
    },
    "FARTCOIN/USD": {
-    "last": 0.07933,
-    "change_24h": 0.0035420619860848657,
+    "last": 0.07855,
+    "change_24h": 0.005504352278545843,
     "funding": 5e-05,
-    "open_interest": 19559320.0
+    "open_interest": 19636572.0
    },
    "PNUT/USD": {
-    "last": 0.02607,
-    "change_24h": -0.012500000000000067,
+    "last": 0.02603,
+    "change_24h": -0.010266159695817456,
     "funding": 5e-05,
-    "open_interest": 31715980.0
+    "open_interest": 31663850.0
    },
    "MOODENG/USD": {
-    "last": 0.028309,
-    "change_24h": -0.009586117622362944,
+    "last": 0.028167,
+    "change_24h": -0.014243718065374056,
     "funding": 5e-05,
-    "open_interest": 30727490.0
+    "open_interest": 30722950.0
    }
   }
  },
@@ -3742,7 +3746,7 @@
  "reports": [
   {
    "day": "2026-11-30",
-   "text": "## 00:02 launch desk\n- launch GROKTIMUS (6.7h old, liq $78,339): **accept** (87%) - liquidity $78,339, 1h volume 1.5x liquidity, buyers 5531 vs sellers 3562, momentum +75% 1h, LP 100% locked\n- LAUNCH OPENED #246 GROKTIMUS/USD $25 @ $0.00113726\n\n## 00:23 launch desk\n- LAUNCH CLOSED #245 Fortnite2/USD: roi, +61.06% ($+15.26)\n\n## 00:43 launch desk\n- LAUNCH CLOSED #242 BOPZOP/USD: roi, +56.92% ($+14.23)\n- launch BOPZOP (14.7h old, liq $36,982): **accept** (51%) - 1h volume 0.4x liquidity, buyers 116 vs sellers 56, momentum +34% 1h\n- LAUNCH OPENED #247 BOPZOP/USD $25 @ $0.000173821\n\n## 01:03 launch desk\n- launch KarenBench (31.4h old, liq $183,074): **accept** (51%) - liquidity $183,074, 1h volume 0.3x liquidity, buyers 5227 vs sellers 3815, LP 100% locked\n- LAUNCH OPENED #248 KarenBench/USD $25 @ $0.00559136\n\n## 01:24 launch desk\n- launch Fortnite2 (31.1h old, liq $81,439): **accept** (51%) - liquidity $81,439, 1h volume 2.0x liquidity, buyers 1825 vs sellers 1445\n- LAUNCH OPENED #249 Fortnite2/USD $25 @ $0.000912535\n- launch DUCK (1.3h old, liq $30,902): **accept** (66%) - 1h volume 17.3x liquidity, buyers 7118 vs sellers 5430, momentum +25% 1h, LP 91% locked\n- LAUNCH OPENED #250 DUCK/USD $25 @ $0.0001818\n\n## 02:04 desk run\n- signal FARTCOIN/USD long @ 0.08008: **reject** (97%) - volume only 0.30x avg, against trend, funding neutral 0.0050%\n\n## 02:24 launch desk\n- LAUNCH CLOSED #250 DUCK/USD: stop_loss, -41.13% ($-10.28)\n\n## 03:05 launch desk\n- LAUNCH CLOSED #248 KarenBench/USD: stop_loss, -25.78% ($-6.44)\n\n## 03:25 launch desk\n- LAUNCH CLOSED #249 Fortnite2/USD: stop_loss, -27.20% ($-6.80)\n\n## 04:06 launch desk\n- launch KarenBench (34.5h old, liq $169,403): **accept** (51%) - liquidity $169,403, 1h volume 0.3x liquidity, momentum +12% 1h, LP 100% locked\n- LAUNCH OPENED #251 KarenBench/USD $25 @ $0.00478336\n\n## 04:26 launch desk\n- LAUNCH CLOSED #251 KarenBench/USD: stop_loss, -28.55% ($-7.14)\n- launch DUCK (4.3h old, liq $25,140): **accept** (66%) - 1h volume 0.9x liquidity, buyers 418 vs sellers 315, momentum +17% 1h, LP 94% locked\n- LAUNCH OPENED #252 DUCK/USD $25 @ $0.000119887\n\n## 04:46 launch desk\n- launch Bully (19.9h old, liq $44,678): **accept** (66%) - 1h volume 1.0x liquidity, buyers 719 vs sellers 569, momentum +28% 1h, LP 97% locked\n- LAUNCH OPENED #253 Bully/USD $25 @ $0.000362691\n\n## 05:26 launch desk\n- launch Fortnite2 (35.2h old, liq $71,474): **accept** (51%) - liquidity $71,474, 1h volume 0.4x liquidity, buyers 463 vs sellers 313\n- LAUNCH OPENED #254 Fortnite2/USD $25 @ $0.000699829\n\n## 06:07 desk run\n- signal FARTCOIN/USD long @ 0.08065: **reject** (99%) - volume only 0.29x avg, against trend, funding neutral 0.0050%, BTC against the trade vs its daily open\n\n## 06:07 launch desk\n- launch KarenBench (36.5h old, liq $151,579): **accept** (51%) - liquidity $151,579, 1h volume 0.5x liquidity, buyers 4994 vs sellers 4157, LP 100% locked\n- LAUNCH OPENED #255 KarenBench/USD $25 @ $0.00382285\n\n## 08:09 launch desk\n- launch fuck (14.7h old, liq $46,746): **accept** (51%) - 1h volume 2.2x liquidity, buyers 1760 vs sellers 1241, momentum +16% 1h\n- LAUNCH OPENED #256 fuck/USD $25 @ $0.000348248\n- launch CS16 (40.4h old, liq $26,694): **accept** (66%) - 1h volume 4.1x liquidity, buyers 364 vs sellers 213, momentum +12% 1h, LP 100% locked\n- LAUNCH OPENED #257 CS16/USD $25 @ $0.000151096\n\n## Morning brief 08:09\nNext seat: **trading_bot** (91%) - context fresh, bot running: bot trades, signal gate guards entries\n\n| pair | last | 24h | funding/8h | open interest |\n|---|---|---|---|---|\n| BONK/USD | 2.08e-06 | +0.48% | -0.0077% | 483,004,400,000 |\n| WIF/USD | 0.13808 | +2.11% | +0.0050% | 24,941,664 |\n| POPCAT/USD | 0.02731 | +0.89% | +0.0050% | 9,370,190 |\n| PENGU/USD | 0.004346 | +1.23% | +0.0050% | 1,067,928,100 |\n| TRUMP/USD | 0.7034 | -5.63% | -0.0189% | 16,843,041 |\n| FARTCOIN/USD | 0.07983 | +3.30% | +0.0050% | 19,994,306 |\n| PNUT/USD | 0.0264 | +0.53% | +0.0050% | 31,255,080 |\n| MOODENG/USD | 0.028405 | -0.76% | +0.0050% | 31,202,690 |\n\n## 08:49 launch desk\n- LAUNCH CLOSED #252 DUCK/USD: roi, +50.95% ($+12.74)\n- launch DUCK (8.7h old, liq $31,623): **accept** (66%) - 1h volume 1.0x liquidity, buyers 446 vs sellers 355, momentum +17% 1h, LP 94% locked\n- LAUNCH OPENED #258 DUCK/USD $25 @ $0.000184628\n\n## 09:29 launch desk\n- LAUNCH CLOSED #254 Fortnite2/USD: stop_loss, -38.31% ($-9.58)\n- LAUNCH CLOSED #256 fuck/USD: stop_loss, -33.19% ($-8.30)\n\n## 10:30 launch desk\n- LAUNCH CLOSED #244 GROKTIMUS/USD: stop_loss, -43.89% ($-10.97)\n- LAUNCH CLOSED #258 DUCK/USD: stop_loss, -33.88% ($-8.47)\n- launch INFINITE (1.3h old, liq $43,863): **accept** (66%) - 1h volume 8.7x liquidity, buyers 10375 vs sellers 2087, momentum +27% 1h, LP 100% locked\n- LAUNCH OPENED #259 INFINITE/USD $25 @ $0.000379154\n\n## 10:51 launch desk\n- LAUNCH CLOSED #259 INFINITE/USD: stop_loss, -73.98% ($-18.50)\n\n## 11:31 launch desk\n- LAUNCH CLOSED #247 BOPZOP/USD: stop_loss, -26.53% ($-6.63)\n- LAUNCH CLOSED #253 Bully/USD: stop_loss, -31.46% ($-7.87)\n- LAUNCH CLOSED #255 KarenBench/USD: stop_loss, -28.96% ($-7.24)\n- launch DUCK (11.4h old, liq $26,201): **accept** (66%) - 1h volume 2.5x liquidity, buyers 850 vs sellers 689, momentum +7% 1h, LP 97% locked\n- LAUNCH OPENED #260 DUCK/USD $25 @ $0.00012625\n\n## 12:12 launch desk\n- launch INFINITE (3.1h old, liq $58,706): **accept** (51%) - liquidity $58,706, 1h volume 11.4x liquidity, momentum +97% 1h\n- LAUNCH OPENED #261 INFINITE/USD $25 @ $0.000494496\n\n## 12:32 launch desk\n- LAUNCH CLOSED #261 INFINITE/USD: stop_loss, -33.97% ($-8.49)\n- launch Yumi (0.6h old, liq $31,425): **accept** (66%) - 1h volume 6.7x liquidity, buyers 2307 vs sellers 591, momentum +496% 1h, LP 100% locked\n- LAUNCH OPENED #262 Yumi/USD $25 @ $0.000206747\n\n## 12:53 launch desk\n- LAUNCH CLOSED #262 Yumi/USD: roi, +71.86% ($+17.96)\n- launch Santadia (1.4h old, liq $36,412): **accept** (66%) - 1h volume 3.9x liquidity, buyers 13310 vs sellers 3576, momentum +42% 1h, LP 100% locked\n- LAUNCH OPENED #263 Santadia/USD $25 @ $0.000272498\n\n## 13:33 desk run\n- signal TRUMP/USD long @ 0.7479: **reject** (92%) - volume 8.18x 20-day avg, against trend, funding neutral -0.0251%, BTC against the trade vs its daily open\n\n## 13:33 launch desk\n- LAUNCH CLOSED #257 CS16/USD: rug_exit, -98.95% ($-24.74)\n- LAUNCH CLOSED #263 Santadia/USD: rug_exit, -99.59% ($-24.90)\n- launch KarenBench (43.9h old, liq $142,057): **accept** (51%) - liquidity $142,057, 1h volume 0.5x liquidity, buyers 4936 vs sellers 4105, LP 100% locked\n- LAUNCH OPENED #264 KarenBench/USD $25 @ $0.00336027\n- launch INFINITE (4.5h old, liq $54,405): **accept** (79%) - liquidity $54,405, 1h volume 2.6x liquidity, buyers 2115 vs sellers 1674, momentum +22% 1h\n- LAUNCH OPENED #265 INFINITE/USD $25 @ $0.000418645\n- launch fuck (20.1h old, liq $47,072): **accept** (51%) - 1h volume 1.0x liquidity, buyers 808 vs sellers 664, momentum +27% 1h\n- LAUNCH OPENED #266 fuck/USD $25 @ $0.000344915\n- launch INF (0.8h old, liq $42,632): **accept** (66%) - 1h volume 22.0x liquidity, buyers 11646 vs sellers 3605, momentum +284% 1h, LP 100% locked\n- launch Chadmas (12.0h old, liq $25,392): **accept** (66%) - 1h volume 2.2x liquidity, buyers 7122 vs sellers 4035, momentum +64% 1h, LP 100% locked\n\n"
+   "text": "## 00:02 launch desk\n- launch GROKTIMUS (6.7h old, liq $78,339): **accept** (87%) - liquidity $78,339, 1h volume 1.5x liquidity, buyers 5531 vs sellers 3562, momentum +75% 1h, LP 100% locked\n- LAUNCH OPENED #246 GROKTIMUS/USD $25 @ $0.00113726\n\n## 00:23 launch desk\n- LAUNCH CLOSED #245 Fortnite2/USD: roi, +61.06% ($+15.26)\n\n## 00:43 launch desk\n- LAUNCH CLOSED #242 BOPZOP/USD: roi, +56.92% ($+14.23)\n- launch BOPZOP (14.7h old, liq $36,982): **accept** (51%) - 1h volume 0.4x liquidity, buyers 116 vs sellers 56, momentum +34% 1h\n- LAUNCH OPENED #247 BOPZOP/USD $25 @ $0.000173821\n\n## 01:03 launch desk\n- launch KarenBench (31.4h old, liq $183,074): **accept** (51%) - liquidity $183,074, 1h volume 0.3x liquidity, buyers 5227 vs sellers 3815, LP 100% locked\n- LAUNCH OPENED #248 KarenBench/USD $25 @ $0.00559136\n\n## 01:24 launch desk\n- launch Fortnite2 (31.1h old, liq $81,439): **accept** (51%) - liquidity $81,439, 1h volume 2.0x liquidity, buyers 1825 vs sellers 1445\n- LAUNCH OPENED #249 Fortnite2/USD $25 @ $0.000912535\n- launch DUCK (1.3h old, liq $30,902): **accept** (66%) - 1h volume 17.3x liquidity, buyers 7118 vs sellers 5430, momentum +25% 1h, LP 91% locked\n- LAUNCH OPENED #250 DUCK/USD $25 @ $0.0001818\n\n## 02:04 desk run\n- signal FARTCOIN/USD long @ 0.08008: **reject** (97%) - volume only 0.30x avg, against trend, funding neutral 0.0050%\n\n## 02:24 launch desk\n- LAUNCH CLOSED #250 DUCK/USD: stop_loss, -41.13% ($-10.28)\n\n## 03:05 launch desk\n- LAUNCH CLOSED #248 KarenBench/USD: stop_loss, -25.78% ($-6.44)\n\n## 03:25 launch desk\n- LAUNCH CLOSED #249 Fortnite2/USD: stop_loss, -27.20% ($-6.80)\n\n## 04:06 launch desk\n- launch KarenBench (34.5h old, liq $169,403): **accept** (51%) - liquidity $169,403, 1h volume 0.3x liquidity, momentum +12% 1h, LP 100% locked\n- LAUNCH OPENED #251 KarenBench/USD $25 @ $0.00478336\n\n## 04:26 launch desk\n- LAUNCH CLOSED #251 KarenBench/USD: stop_loss, -28.55% ($-7.14)\n- launch DUCK (4.3h old, liq $25,140): **accept** (66%) - 1h volume 0.9x liquidity, buyers 418 vs sellers 315, momentum +17% 1h, LP 94% locked\n- LAUNCH OPENED #252 DUCK/USD $25 @ $0.000119887\n\n## 04:46 launch desk\n- launch Bully (19.9h old, liq $44,678): **accept** (66%) - 1h volume 1.0x liquidity, buyers 719 vs sellers 569, momentum +28% 1h, LP 97% locked\n- LAUNCH OPENED #253 Bully/USD $25 @ $0.000362691\n\n## 05:26 launch desk\n- launch Fortnite2 (35.2h old, liq $71,474): **accept** (51%) - liquidity $71,474, 1h volume 0.4x liquidity, buyers 463 vs sellers 313\n- LAUNCH OPENED #254 Fortnite2/USD $25 @ $0.000699829\n\n## 06:07 desk run\n- signal FARTCOIN/USD long @ 0.08065: **reject** (99%) - volume only 0.29x avg, against trend, funding neutral 0.0050%, BTC against the trade vs its daily open\n\n## 06:07 launch desk\n- launch KarenBench (36.5h old, liq $151,579): **accept** (51%) - liquidity $151,579, 1h volume 0.5x liquidity, buyers 4994 vs sellers 4157, LP 100% locked\n- LAUNCH OPENED #255 KarenBench/USD $25 @ $0.00382285\n\n## 08:09 launch desk\n- launch fuck (14.7h old, liq $46,746): **accept** (51%) - 1h volume 2.2x liquidity, buyers 1760 vs sellers 1241, momentum +16% 1h\n- LAUNCH OPENED #256 fuck/USD $25 @ $0.000348248\n- launch CS16 (40.4h old, liq $26,694): **accept** (66%) - 1h volume 4.1x liquidity, buyers 364 vs sellers 213, momentum +12% 1h, LP 100% locked\n- LAUNCH OPENED #257 CS16/USD $25 @ $0.000151096\n\n## Morning brief 08:09\nNext seat: **trading_bot** (91%) - context fresh, bot running: bot trades, signal gate guards entries\n\n| pair | last | 24h | funding/8h | open interest |\n|---|---|---|---|---|\n| BONK/USD | 2.08e-06 | +0.48% | -0.0077% | 483,004,400,000 |\n| WIF/USD | 0.13808 | +2.11% | +0.0050% | 24,941,664 |\n| POPCAT/USD | 0.02731 | +0.89% | +0.0050% | 9,370,190 |\n| PENGU/USD | 0.004346 | +1.23% | +0.0050% | 1,067,928,100 |\n| TRUMP/USD | 0.7034 | -5.63% | -0.0189% | 16,843,041 |\n| FARTCOIN/USD | 0.07983 | +3.30% | +0.0050% | 19,994,306 |\n| PNUT/USD | 0.0264 | +0.53% | +0.0050% | 31,255,080 |\n| MOODENG/USD | 0.028405 | -0.76% | +0.0050% | 31,202,690 |\n\n## 08:49 launch desk\n- LAUNCH CLOSED #252 DUCK/USD: roi, +50.95% ($+12.74)\n- launch DUCK (8.7h old, liq $31,623): **accept** (66%) - 1h volume 1.0x liquidity, buyers 446 vs sellers 355, momentum +17% 1h, LP 94% locked\n- LAUNCH OPENED #258 DUCK/USD $25 @ $0.000184628\n\n## 09:29 launch desk\n- LAUNCH CLOSED #254 Fortnite2/USD: stop_loss, -38.31% ($-9.58)\n- LAUNCH CLOSED #256 fuck/USD: stop_loss, -33.19% ($-8.30)\n\n## 10:30 launch desk\n- LAUNCH CLOSED #244 GROKTIMUS/USD: stop_loss, -43.89% ($-10.97)\n- LAUNCH CLOSED #258 DUCK/USD: stop_loss, -33.88% ($-8.47)\n- launch INFINITE (1.3h old, liq $43,863): **accept** (66%) - 1h volume 8.7x liquidity, buyers 10375 vs sellers 2087, momentum +27% 1h, LP 100% locked\n- LAUNCH OPENED #259 INFINITE/USD $25 @ $0.000379154\n\n## 10:51 launch desk\n- LAUNCH CLOSED #259 INFINITE/USD: stop_loss, -73.98% ($-18.50)\n\n## 11:31 launch desk\n- LAUNCH CLOSED #247 BOPZOP/USD: stop_loss, -26.53% ($-6.63)\n- LAUNCH CLOSED #253 Bully/USD: stop_loss, -31.46% ($-7.87)\n- LAUNCH CLOSED #255 KarenBench/USD: stop_loss, -28.96% ($-7.24)\n- launch DUCK (11.4h old, liq $26,201): **accept** (66%) - 1h volume 2.5x liquidity, buyers 850 vs sellers 689, momentum +7% 1h, LP 97% locked\n- LAUNCH OPENED #260 DUCK/USD $25 @ $0.00012625\n\n## 12:12 launch desk\n- launch INFINITE (3.1h old, liq $58,706): **accept** (51%) - liquidity $58,706, 1h volume 11.4x liquidity, momentum +97% 1h\n- LAUNCH OPENED #261 INFINITE/USD $25 @ $0.000494496\n\n## 12:32 launch desk\n- LAUNCH CLOSED #261 INFINITE/USD: stop_loss, -33.97% ($-8.49)\n- launch Yumi (0.6h old, liq $31,425): **accept** (66%) - 1h volume 6.7x liquidity, buyers 2307 vs sellers 591, momentum +496% 1h, LP 100% locked\n- LAUNCH OPENED #262 Yumi/USD $25 @ $0.000206747\n\n## 12:53 launch desk\n- LAUNCH CLOSED #262 Yumi/USD: roi, +71.86% ($+17.96)\n- launch Santadia (1.4h old, liq $36,412): **accept** (66%) - 1h volume 3.9x liquidity, buyers 13310 vs sellers 3576, momentum +42% 1h, LP 100% locked\n- LAUNCH OPENED #263 Santadia/USD $25 @ $0.000272498\n\n## 13:33 desk run\n- signal TRUMP/USD long @ 0.7479: **reject** (92%) - volume 8.18x 20-day avg, against trend, funding neutral -0.0251%, BTC against the trade vs its daily open\n\n## 13:33 launch desk\n- LAUNCH CLOSED #257 CS16/USD: rug_exit, -98.95% ($-24.74)\n- LAUNCH CLOSED #263 Santadia/USD: rug_exit, -99.59% ($-24.90)\n- launch KarenBench (43.9h old, liq $142,057): **accept** (51%) - liquidity $142,057, 1h volume 0.5x liquidity, buyers 4936 vs sellers 4105, LP 100% locked\n- LAUNCH OPENED #264 KarenBench/USD $25 @ $0.00336027\n- launch INFINITE (4.5h old, liq $54,405): **accept** (79%) - liquidity $54,405, 1h volume 2.6x liquidity, buyers 2115 vs sellers 1674, momentum +22% 1h\n- LAUNCH OPENED #265 INFINITE/USD $25 @ $0.000418645\n- launch fuck (20.1h old, liq $47,072): **accept** (51%) - 1h volume 1.0x liquidity, buyers 808 vs sellers 664, momentum +27% 1h\n- LAUNCH OPENED #266 fuck/USD $25 @ $0.000344915\n- launch INF (0.8h old, liq $42,632): **accept** (66%) - 1h volume 22.0x liquidity, buyers 11646 vs sellers 3605, momentum +284% 1h, LP 100% locked\n- launch Chadmas (12.0h old, liq $25,392): **accept** (66%) - 1h volume 2.2x liquidity, buyers 7122 vs sellers 4035, momentum +64% 1h, LP 100% locked\n\n## 15:15 launch desk\n- LAUNCH CLOSED #260 DUCK/USD: stop_loss, -65.83% ($-16.46)\n\n"
   },
   {
    "day": "2026-11-29",
@@ -3774,8 +3778,8 @@
    ],
    "paper_only": true
   },
-  "wallet": 11.941397784415557,
-  "equity_now": 129.6587517912461,
+  "wallet": 20.484803725009616,
+  "equity_now": 121.62987448438257,
   "open": [
    {
     "trade_id": 246,
@@ -3791,25 +3795,8 @@
     "entry_liquidity": 78338.96,
     "stop": 0.0008529449999999999,
     "target": 0.0017058899999999998,
-    "last_price": 0.001357,
-    "last_liquidity": 87203.98
-   },
-   {
-    "trade_id": 260,
-    "pair": "DUCK/USD",
-    "mint": "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump",
-    "url": "https://dexscreener.com/solana/gdbzqt72uqyk4kdgzvm4oifs9anqzah7zxnqoyxtjz23",
-    "is_short": false,
-    "open_rate": 0.00012625,
-    "open_ts": 1796056303.1772406,
-    "stake": 25,
-    "amount": 198019.801980198,
-    "open_date": "2026-11-30T16:31:43.177241+00:00",
-    "entry_liquidity": 26201.46,
-    "stop": 9.46875e-05,
-    "target": 0.000189375,
-    "last_price": 0.0001059,
-    "last_liquidity": 24139.67
+    "last_price": 0.001332,
+    "last_liquidity": 86418.95
    },
    {
     "trade_id": 264,
@@ -3825,8 +3812,8 @@
     "entry_liquidity": 142056.8,
     "stop": 0.0025202025,
     "target": 0.005040405,
-    "last_price": 0.003298,
-    "last_liquidity": 141415.88
+    "last_price": 0.003438,
+    "last_liquidity": 144240.62
    },
    {
     "trade_id": 265,
@@ -3842,8 +3829,8 @@
     "entry_liquidity": 54404.68,
     "stop": 0.00031398375,
     "target": 0.0006279675,
-    "last_price": 0.0003736,
-    "last_liquidity": 51736.4
+    "last_price": 0.0004498,
+    "last_liquidity": 57020.08
    },
    {
     "trade_id": 266,
@@ -3859,45 +3846,11 @@
     "entry_liquidity": 47072.15,
     "stop": 0.00025868625000000003,
     "target": 0.0005173725000000001,
-    "last_price": 0.0002933,
-    "last_liquidity": 43499.83
+    "last_price": 0.0002821,
+    "last_liquidity": 42620.09
    }
   ],
   "closed": [
-   {
-    "trade_id": 159,
-    "pair": "DragonRiders/USD",
-    "mint": "5xrT8y2KU2YwzipwCMNxxTc8KAGQd4wjtGTc2WyJJCMh",
-    "url": "https://dexscreener.com/solana/9s1upzzuzppu1qnlpr7vdn8azxxxbxrayetanzv8psar",
-    "is_short": false,
-    "open_rate": 0.00011918,
-    "open_ts": 1795748314.1330895,
-    "stake": 25,
-    "amount": 209766.739385803,
-    "open_date": "2026-11-27T02:58:34.133090+00:00",
-    "entry_liquidity": 29408.03,
-    "stop": 8.9385e-05,
-    "target": 0.00017877,
-    "last_price": 4.673e-05,
-    "last_liquidity": 18709,
-    "is_open": false,
-    "close_rate": 4.62627e-05,
-    "close_timestamp": 1795771386956.4011,
-    "close_date": "2026-11-27T09:23:06.956401+00:00",
-    "close_profit": -0.611825,
-    "profit_abs": -15.2956,
-    "exit_reason": "stop_loss",
-    "orders": [
-     {
-      "status": "closed",
-      "filled": 209766.739385803
-     },
-     {
-      "status": "closed",
-      "filled": 209766.739385803
-     }
-    ]
-   },
    {
     "trade_id": 166,
     "pair": "Kibo/USD",
@@ -7263,6 +7216,40 @@
       "filled": 91743.79261499167
      }
     ]
+   },
+   {
+    "trade_id": 260,
+    "pair": "DUCK/USD",
+    "mint": "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump",
+    "url": "https://dexscreener.com/solana/gdbzqt72uqyk4kdgzvm4oifs9anqzah7zxnqoyxtjz23",
+    "is_short": false,
+    "open_rate": 0.00012625,
+    "open_ts": 1796056303.1772406,
+    "stake": 25,
+    "amount": 198019.801980198,
+    "open_date": "2026-11-30T16:31:43.177241+00:00",
+    "entry_liquidity": 26201.46,
+    "stop": 9.46875e-05,
+    "target": 0.000189375,
+    "last_price": 4.358e-05,
+    "last_liquidity": 15093.69,
+    "is_open": false,
+    "close_rate": 4.31442e-05,
+    "close_timestamp": 1796069697188.7988,
+    "close_date": "2026-11-30T20:14:57.188799+00:00",
+    "close_profit": -0.658264,
+    "profit_abs": -16.4566,
+    "exit_reason": "stop_loss",
+    "orders": [
+     {
+      "status": "closed",
+      "filled": 198019.801980198
+     },
+     {
+      "status": "closed",
+      "filled": 198019.801980198
+     }
+    ]
    }
   ],
   "equity": [
@@ -9397,9 +9384,50 @@
    [
     1796064831,
     129.66
+   ],
+   [
+    1796069708,
+    121.63
    ]
   ],
   "checks": [
+   {
+    "ts": 1796069708.9092832,
+    "gate": "check_launch",
+    "inputs": {
+     "mint": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump",
+     "symbol": "Chadmas",
+     "dex": "pumpswap",
+     "price": 0.0002727,
+     "liquidity": 36366.05,
+     "fdv": 272775,
+     "vol_h1": 8379.07,
+     "buys_h1": 4601,
+     "sells_h1": 73,
+     "chg_h1": 43.5,
+     "chg_h6": 538,
+     "age_h": 13.675607999695671,
+     "url": "https://dexscreener.com/solana/4xhlmdwlpbwpjrhrcxz2xhjgzwmtftqnzqnlpkyvrahx",
+     "mint_authority": false,
+     "freeze_authority": false,
+     "rug_score": 1,
+     "lp_locked_pct": 100,
+     "rug_danger": []
+    },
+    "choice": "verify_more",
+    "probabilities": {
+     "verify_more": 0.333,
+     "reject": 0.333,
+     "accept": 0.333
+    },
+    "confidence": 0.333,
+    "reasons": [
+     "buyers 4601 vs sellers 73",
+     "momentum +44% 1h",
+     "LP 100% locked"
+    ],
+    "score": 3.0
+   },
    {
     "ts": 1796064831.1897147,
     "gate": "check_launch",
@@ -10818,45 +10846,17 @@
      "dumping -30% 1h"
     ],
     "score": 2.5
-   },
-   {
-    "ts": 1796047789.7916117,
-    "gate": "check_launch",
-    "inputs": {
-     "mint": "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or",
-     "symbol": "INFINITE",
-     "dex": "pumpswap",
-     "price": 1.69e-05,
-     "liquidity": 8202.4,
-     "fdv": 16902,
-     "vol_h1": 230634.78,
-     "buys_h1": 3052,
-     "sells_h1": 3002,
-     "chg_h1": -41.24,
-     "chg_h6": -41.24,
-     "age_h": 0.08877972112761603,
-     "url": "https://dexscreener.com/solana/d4vs4btfsrrpaew5ulskxbsgstxyqkgrjiokfnmwshkt",
-     "mint_authority": false,
-     "freeze_authority": false,
-     "rug_score": 0,
-     "lp_locked_pct": null,
-     "rug_danger": []
-    },
-    "choice": "reject",
-    "probabilities": {
-     "reject": 0.965,
-     "verify_more": 0.018,
-     "accept": 0.018
-    },
-    "confidence": 0.965,
-    "reasons": [
-     "liquidity $8,202 < $25,000"
-    ],
-    "score": null
    }
   ],
-  "watching": 84,
+  "watching": 80,
   "graded": [
+   {
+    "ts": 1796069697.188799,
+    "symbol": "GROKTIMUS",
+    "score": 2.0,
+    "choice": "reject",
+    "r": -1
+   },
    {
     "ts": 1796063600.1189578,
     "symbol": "GROKTIMUS",
@@ -11059,17 +11059,10 @@
     "score": 4.0,
     "choice": "accept",
     "r": -1
-   },
-   {
-    "ts": 1795929457.6540167,
-    "symbol": "BITCOINU",
-    "score": 3.0,
-    "choice": "verify_more",
-    "r": -1
    }
   ],
   "stats": {
-   "trades": 261,
+   "trades": 262,
    "wins": 74,
    "best": 2.719982,
    "worst": -0.9989
