@@ -1,10 +1,10 @@
 # Paper desk status
-Updated 2026-11-30 10:30 (New York). Paper money only.
+Updated 2026-11-30 10:51 (New York). Paper money only.
 
 Wallet: **$985.09** (-14.91 USD, -1.49%) - 13 closed trades, 2 wins
 
 ## Open trades
-- #13 PNUT/USD short @ 0.02644, now 0.02593 (+1.93%), stop 0.0285552, target 0.0222096
+- #13 PNUT/USD short @ 0.02644, now 0.02611 (+1.25%), stop 0.0285552, target 0.0222096
 - #15 POPCAT/USD long @ 0.02723, now 0.02684 (-1.43%), stop 0.0250516, target 0.0315868
 
 ## Last 10 closed
