@@ -1,5 +1,5 @@
 {
- "updated": 1796028369.6914454,
+ "updated": 1796029575.0118034,
  "limits": {
   "pairs": [
    "BONK/USD",
@@ -44,7 +44,7 @@
   ]
  },
  "wallet": 985.0897878388041,
- "equity_now": 985.9621735729243,
+ "equity_now": 985.7568986219964,
  "open": [
   {
    "trade_id": 13,
@@ -2470,58 +2470,62 @@
   [
    1796028362,
    985.96
+  ],
+  [
+   1796029571,
+   985.76
   ]
  ],
  "scout": {
-  "ts": 1796028355.738821,
+  "ts": 1796029564.719216,
   "pairs": {
    "BONK/USD": {
-    "last": 2.09e-06,
-    "change_24h": 0.029556650246305383,
-    "funding": -0.0001496646319878,
-    "open_interest": 485763900000.0
+    "last": 2.08e-06,
+    "change_24h": 0.02970297029702973,
+    "funding": -0.000154955127167,
+    "open_interest": 485714000000.0
    },
    "WIF/USD": {
-    "last": 0.13666,
-    "change_24h": 0.034597622832916786,
+    "last": 0.13642,
+    "change_24h": 0.03536733454766261,
     "funding": 5e-05,
-    "open_interest": 25061098.0
+    "open_interest": 25037306.0
    },
    "POPCAT/USD": {
-    "last": 0.02743,
-    "change_24h": 0.04296577946768054,
+    "last": 0.02738,
+    "change_24h": 0.049444231506324376,
     "funding": 5e-05,
-    "open_interest": 9408900.0
+    "open_interest": 9406570.0
    },
    "PENGU/USD": {
-    "last": 0.004318,
-    "change_24h": 0.03276728055489109,
+    "last": 0.004319,
+    "change_24h": 0.03997110522513858,
     "funding": 5e-05,
-    "open_interest": 1070059100.0
+    "open_interest": 1069862600.0
    },
    "TRUMP/USD": {
-    "last": 0.7015,
-    "change_24h": -0.05343408446903253,
-    "funding": -0.000303688369566,
-    "open_interest": 16387162.8
+    "last": 0.6963,
+    "change_24h": -0.06310548977395036,
+    "funding": -0.0003144091175582,
+    "open_interest": 16508168.2
    },
    "FARTCOIN/USD": {
-    "last": 0.07937,
-    "change_24h": 0.04626944371210118,
-    "funding": -5.39707625289e-05,
-    "open_interest": 20133964.0
+    "last": 0.07932,
+    "change_24h": 0.047543581616481756,
+    "funding": -6.46994920555e-05,
+    "open_interest": 20174975.0
    },
    "PNUT/USD": {
-    "last": 0.02612,
-    "change_24h": 0.020312499999999956,
+    "last": 0.02618,
+    "change_24h": 0.03274161735700187,
     "funding": 5e-05,
-    "open_interest": 31145910.0
+    "open_interest": 31099500.0
    },
    "MOODENG/USD": {
-    "last": 0.028539,
-    "change_24h": 0.02286656392244013,
+    "last": 0.028495,
+    "change_24h": 0.028551833670228177,
     "funding": 5e-05,
-    "open_interest": 31688350.0
+    "open_interest": 31678120.0
    }
   }
  },
@@ -3624,7 +3628,7 @@
  "reports": [
   {
    "day": "2026-11-30",
-   "text": "## 00:02 launch desk\n- launch GROKTIMUS (6.7h old, liq $78,339): **accept** (87%) - liquidity $78,339, 1h volume 1.5x liquidity, buyers 5531 vs sellers 3562, momentum +75% 1h, LP 100% locked\n- LAUNCH OPENED #246 GROKTIMUS/USD $25 @ $0.00113726\n\n## 00:23 launch desk\n- LAUNCH CLOSED #245 Fortnite2/USD: roi, +61.06% ($+15.26)\n\n## 00:43 launch desk\n- LAUNCH CLOSED #242 BOPZOP/USD: roi, +56.92% ($+14.23)\n- launch BOPZOP (14.7h old, liq $36,982): **accept** (51%) - 1h volume 0.4x liquidity, buyers 116 vs sellers 56, momentum +34% 1h\n- LAUNCH OPENED #247 BOPZOP/USD $25 @ $0.000173821\n\n## 01:03 launch desk\n- launch KarenBench (31.4h old, liq $183,074): **accept** (51%) - liquidity $183,074, 1h volume 0.3x liquidity, buyers 5227 vs sellers 3815, LP 100% locked\n- LAUNCH OPENED #248 KarenBench/USD $25 @ $0.00559136\n\n## 01:24 launch desk\n- launch Fortnite2 (31.1h old, liq $81,439): **accept** (51%) - liquidity $81,439, 1h volume 2.0x liquidity, buyers 1825 vs sellers 1445\n- LAUNCH OPENED #249 Fortnite2/USD $25 @ $0.000912535\n- launch DUCK (1.3h old, liq $30,902): **accept** (66%) - 1h volume 17.3x liquidity, buyers 7118 vs sellers 5430, momentum +25% 1h, LP 91% locked\n- LAUNCH OPENED #250 DUCK/USD $25 @ $0.0001818\n\n## 02:04 desk run\n- signal FARTCOIN/USD long @ 0.08008: **reject** (97%) - volume only 0.30x avg, against trend, funding neutral 0.0050%\n\n## 02:24 launch desk\n- LAUNCH CLOSED #250 DUCK/USD: stop_loss, -41.13% ($-10.28)\n\n## 03:05 launch desk\n- LAUNCH CLOSED #248 KarenBench/USD: stop_loss, -25.78% ($-6.44)\n\n## 03:25 launch desk\n- LAUNCH CLOSED #249 Fortnite2/USD: stop_loss, -27.20% ($-6.80)\n\n"
+   "text": "## 00:02 launch desk\n- launch GROKTIMUS (6.7h old, liq $78,339): **accept** (87%) - liquidity $78,339, 1h volume 1.5x liquidity, buyers 5531 vs sellers 3562, momentum +75% 1h, LP 100% locked\n- LAUNCH OPENED #246 GROKTIMUS/USD $25 @ $0.00113726\n\n## 00:23 launch desk\n- LAUNCH CLOSED #245 Fortnite2/USD: roi, +61.06% ($+15.26)\n\n## 00:43 launch desk\n- LAUNCH CLOSED #242 BOPZOP/USD: roi, +56.92% ($+14.23)\n- launch BOPZOP (14.7h old, liq $36,982): **accept** (51%) - 1h volume 0.4x liquidity, buyers 116 vs sellers 56, momentum +34% 1h\n- LAUNCH OPENED #247 BOPZOP/USD $25 @ $0.000173821\n\n## 01:03 launch desk\n- launch KarenBench (31.4h old, liq $183,074): **accept** (51%) - liquidity $183,074, 1h volume 0.3x liquidity, buyers 5227 vs sellers 3815, LP 100% locked\n- LAUNCH OPENED #248 KarenBench/USD $25 @ $0.00559136\n\n## 01:24 launch desk\n- launch Fortnite2 (31.1h old, liq $81,439): **accept** (51%) - liquidity $81,439, 1h volume 2.0x liquidity, buyers 1825 vs sellers 1445\n- LAUNCH OPENED #249 Fortnite2/USD $25 @ $0.000912535\n- launch DUCK (1.3h old, liq $30,902): **accept** (66%) - 1h volume 17.3x liquidity, buyers 7118 vs sellers 5430, momentum +25% 1h, LP 91% locked\n- LAUNCH OPENED #250 DUCK/USD $25 @ $0.0001818\n\n## 02:04 desk run\n- signal FARTCOIN/USD long @ 0.08008: **reject** (97%) - volume only 0.30x avg, against trend, funding neutral 0.0050%\n\n## 02:24 launch desk\n- LAUNCH CLOSED #250 DUCK/USD: stop_loss, -41.13% ($-10.28)\n\n## 03:05 launch desk\n- LAUNCH CLOSED #248 KarenBench/USD: stop_loss, -25.78% ($-6.44)\n\n## 03:25 launch desk\n- LAUNCH CLOSED #249 Fortnite2/USD: stop_loss, -27.20% ($-6.80)\n\n## 04:06 launch desk\n- launch KarenBench (34.5h old, liq $169,403): **accept** (51%) - liquidity $169,403, 1h volume 0.3x liquidity, momentum +12% 1h, LP 100% locked\n- LAUNCH OPENED #251 KarenBench/USD $25 @ $0.00478336\n\n"
   },
   {
    "day": "2026-11-29",
@@ -3656,8 +3660,8 @@
    ],
    "paper_only": true
   },
-  "wallet": 174.05715422044022,
-  "equity_now": 246.75418297551437,
+  "wallet": 149.05715422044022,
+  "equity_now": 249.6948018763294,
   "open": [
    {
     "trade_id": 244,
@@ -3673,8 +3677,8 @@
     "entry_liquidity": 37365.7,
     "stop": 0.00012771450000000003,
     "target": 0.00025542900000000005,
-    "last_price": 0.0001608,
-    "last_liquidity": 37314.25
+    "last_price": 0.0001517,
+    "last_liquidity": 36160.83
    },
    {
     "trade_id": 246,
@@ -3690,8 +3694,8 @@
     "entry_liquidity": 78338.96,
     "stop": 0.0008529449999999999,
     "target": 0.0017058899999999998,
-    "last_price": 0.001238,
-    "last_liquidity": 82473.74
+    "last_price": 0.001473,
+    "last_liquidity": 90179.62
    },
    {
     "trade_id": 247,
@@ -3707,8 +3711,24 @@
     "entry_liquidity": 36981.81,
     "stop": 0.00013036575,
     "target": 0.0002607315,
-    "last_price": 0.0001572,
-    "last_liquidity": 35226.36
+    "last_price": 0.0001547,
+    "last_liquidity": 34937.61
+   },
+   {
+    "trade_id": 251,
+    "pair": "KarenBench/USD",
+    "mint": "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump",
+    "url": "https://dexscreener.com/solana/8ghu9seox3skwthdmdz9glnr8tasbszjfycmfxztyuyl",
+    "is_short": false,
+    "open_rate": 0.0047833599999999995,
+    "open_ts": 1796029571.751823,
+    "stake": 25,
+    "amount": 5226.451699223977,
+    "open_date": "2026-11-30T09:06:11.751823+00:00",
+    "entry_liquidity": 169402.54,
+    "stop": 0.0035875199999999994,
+    "target": 0.007175039999999999,
+    "last_price": 0.004736
    }
   ],
   "closed": [
@@ -9133,9 +9153,86 @@
    [
     1796028369,
     246.75
+   ],
+   [
+    1796029575,
+    249.69
    ]
   ],
   "checks": [
+   {
+    "ts": 1796029575.0076902,
+    "gate": "check_launch",
+    "inputs": {
+     "mint": "FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF",
+     "symbol": "\u51cc\u9f99",
+     "dex": "pumpswap",
+     "price": 7.547e-06,
+     "liquidity": 5398.09,
+     "fdv": 7547,
+     "vol_h1": 273.78,
+     "buys_h1": 44,
+     "sells_h1": 42,
+     "chg_h1": -12.51,
+     "chg_h6": -27.12,
+     "age_h": 24.235486617485684,
+     "url": "https://dexscreener.com/solana/6cdnwwxmxig5gdotgnnmezaeim3ttdkz9fvwauhr8jx1",
+     "mint_authority": false,
+     "freeze_authority": false,
+     "rug_score": 0,
+     "lp_locked_pct": null,
+     "rug_danger": []
+    },
+    "choice": "reject",
+    "probabilities": {
+     "reject": 0.965,
+     "verify_more": 0.018,
+     "accept": 0.018
+    },
+    "confidence": 0.965,
+    "reasons": [
+     "liquidity $5,398 < $25,000"
+    ],
+    "score": null
+   },
+   {
+    "ts": 1796029575.0072842,
+    "gate": "check_launch",
+    "inputs": {
+     "mint": "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump",
+     "symbol": "KarenBench",
+     "dex": "pumpswap",
+     "price": 0.004736,
+     "liquidity": 169402.54,
+     "fdv": 4735832,
+     "vol_h1": 56903.34,
+     "buys_h1": 5168,
+     "sells_h1": 4377,
+     "chg_h1": 11.86,
+     "chg_h6": 5.15,
+     "age_h": 34.485486617485684,
+     "url": "https://dexscreener.com/solana/8ghu9seox3skwthdmdz9glnr8tasbszjfycmfxztyuyl",
+     "mint_authority": false,
+     "freeze_authority": false,
+     "rug_score": 31,
+     "lp_locked_pct": 99.73427393793799,
+     "rug_danger": []
+    },
+    "choice": "accept",
+    "probabilities": {
+     "verify_more": 0.307,
+     "reject": 0.186,
+     "accept": 0.506
+    },
+    "confidence": 0.506,
+    "reasons": [
+     "liquidity $169,403",
+     "1h volume 0.3x liquidity",
+     "momentum +12% 1h",
+     "LP 100% locked"
+    ],
+    "score": 3.5
+   },
    {
     "ts": 1796027143.4099634,
     "gate": "check_launch",
@@ -10501,80 +10598,17 @@
      "liquidity $15,770 < $25,000"
     ],
     "score": null
-   },
-   {
-    "ts": 1796007695.1149077,
-    "gate": "check_launch",
-    "inputs": {
-     "mint": "HypWz898g3NkrHrGtVAeHDUgmBssCv2rc1h7Yx9Kpump",
-     "symbol": "HEPE",
-     "dex": "pumpswap",
-     "price": 6.322e-05,
-     "liquidity": 17374.05,
-     "fdv": 63112,
-     "vol_h1": 160817.18,
-     "buys_h1": 3583,
-     "sells_h1": 2210,
-     "chg_h1": 114,
-     "chg_h6": 114,
-     "age_h": 0.6018716580337948,
-     "url": "https://dexscreener.com/solana/outjweachec8j6cdq1ov6ycnm3dzcygpfpefkzi6oqb",
-     "mint_authority": false,
-     "freeze_authority": false,
-     "rug_score": 0,
-     "lp_locked_pct": null,
-     "rug_danger": []
-    },
-    "choice": "reject",
-    "probabilities": {
-     "reject": 0.965,
-     "verify_more": 0.018,
-     "accept": 0.018
-    },
-    "confidence": 0.965,
-    "reasons": [
-     "liquidity $17,374 < $25,000"
-    ],
-    "score": null
-   },
-   {
-    "ts": 1796007695.1147752,
-    "gate": "check_launch",
-    "inputs": {
-     "mint": "9zb9J8bePzGzuJdA57PpUpVqMbNSoGhCUrFoN3Y3pump",
-     "symbol": "Peepleware",
-     "dex": "pumpswap",
-     "price": 6.735e-05,
-     "liquidity": 21472.68,
-     "fdv": 67352,
-     "vol_h1": 90898.8,
-     "buys_h1": 1350,
-     "sells_h1": 1130,
-     "chg_h1": 50.68,
-     "chg_h6": 50.68,
-     "age_h": 0.3685383247004615,
-     "url": "https://dexscreener.com/solana/dfzv7frq3cxrdwattk2rw3ar7psmtgacjgguvogcyw5r",
-     "mint_authority": false,
-     "freeze_authority": false,
-     "rug_score": 0,
-     "lp_locked_pct": null,
-     "rug_danger": []
-    },
-    "choice": "reject",
-    "probabilities": {
-     "reject": 0.965,
-     "verify_more": 0.018,
-     "accept": 0.018
-    },
-    "confidence": 0.965,
-    "reasons": [
-     "liquidity $21,473 < $25,000"
-    ],
-    "score": null
    }
   ],
-  "watching": 77,
+  "watching": 76,
   "graded": [
+   {
+    "ts": 1796029571.751823,
+    "symbol": "\u51cc\u9f99",
+    "score": 4.0,
+    "choice": "accept",
+    "r": -1
+   },
    {
     "ts": 1796022275.8939123,
     "symbol": "SPSC",
@@ -10777,13 +10811,6 @@
     "score": 4.0,
     "choice": "accept",
     "r": -1
-   },
-   {
-    "ts": 1795902369.5107548,
-    "symbol": "MAYA",
-    "score": 4.5,
-    "choice": "accept",
-    "r": 2
    }
   ],
   "stats": {
