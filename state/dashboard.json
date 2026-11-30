@@ -1,5 +1,5 @@
 {
- "updated": 1796041740.4117725,
+ "updated": 1796042965.2523532,
  "limits": {
   "pairs": [
    "BONK/USD",
@@ -44,7 +44,7 @@
   ]
  },
  "wallet": 985.0897878388041,
- "equity_now": 985.3458000794637,
+ "equity_now": 985.2901651369141,
  "open": [
   {
    "trade_id": 13,
@@ -2510,58 +2510,62 @@
   [
    1796041738,
    985.35
+  ],
+  [
+   1796042960,
+   985.29
   ]
  ],
  "scout": {
-  "ts": 1796041730.273987,
+  "ts": 1796042953.6680796,
   "pairs": {
    "BONK/USD": {
-    "last": 2.08e-06,
-    "change_24h": 0.019607843137254832,
-    "funding": -0.0001407056156228,
-    "open_interest": 481882500000.0
+    "last": 2.07e-06,
+    "change_24h": 0.014705882352941346,
+    "funding": -9.73120344149e-05,
+    "open_interest": 482814600000.0
    },
    "WIF/USD": {
-    "last": 0.1375,
-    "change_24h": 0.045706897862955564,
+    "last": 0.13799,
+    "change_24h": 0.04831725290587263,
     "funding": 5e-05,
-    "open_interest": 24919111.0
+    "open_interest": 24941963.0
    },
    "POPCAT/USD": {
-    "last": 0.02729,
-    "change_24h": 0.022097378277153412,
+    "last": 0.02727,
+    "change_24h": 0.02134831460674147,
     "funding": 5e-05,
-    "open_interest": 9369090.0
+    "open_interest": 9362340.0
    },
    "PENGU/USD": {
-    "last": 0.004334,
-    "change_24h": 0.026284631778356715,
+    "last": 0.004345,
+    "change_24h": 0.028889415107743233,
     "funding": 5e-05,
-    "open_interest": 1071044600.0
+    "open_interest": 1071873900.0
    },
    "TRUMP/USD": {
-    "last": 0.7082,
-    "change_24h": -0.04977861263920558,
-    "funding": -0.0002058522169085,
-    "open_interest": 16847045.3
+    "last": 0.7044,
+    "change_24h": -0.05487723064537764,
+    "funding": -0.0001920495509069,
+    "open_interest": 16893972.6
    },
    "FARTCOIN/USD": {
-    "last": 0.07983,
-    "change_24h": 0.04763779527559042,
+    "last": 0.07992,
+    "change_24h": 0.04881889763779523,
     "funding": 5e-05,
-    "open_interest": 20032662.0
+    "open_interest": 20032582.0
    },
    "PNUT/USD": {
-    "last": 0.02631,
-    "change_24h": 0.01740139211136893,
+    "last": 0.02632,
+    "change_24h": 0.017788089713843824,
     "funding": 5e-05,
-    "open_interest": 31448700.0
+    "open_interest": 31329650.0
    },
    "MOODENG/USD": {
-    "last": 0.028531,
-    "change_24h": 0.013498632375404052,
+    "last": 0.028398,
+    "change_24h": 0.008774111044012711,
     "funding": 5e-05,
-    "open_interest": 31198060.0
+    "open_interest": 31303440.0
    }
   }
  },
@@ -3710,7 +3714,7 @@
    "paper_only": true
   },
   "wallet": 66.91844837350419,
-  "equity_now": 244.63574872371595,
+  "equity_now": 254.46095666052025,
   "open": [
    {
     "trade_id": 244,
@@ -3726,8 +3730,8 @@
     "entry_liquidity": 37365.7,
     "stop": 0.00012771450000000003,
     "target": 0.00025542900000000005,
-    "last_price": 0.0001438,
-    "last_liquidity": 35380.31
+    "last_price": 0.0001565,
+    "last_liquidity": 37080.05
    },
    {
     "trade_id": 246,
@@ -3743,8 +3747,8 @@
     "entry_liquidity": 78338.96,
     "stop": 0.0008529449999999999,
     "target": 0.0017058899999999998,
-    "last_price": 0.001499,
-    "last_liquidity": 90980.45
+    "last_price": 0.001527,
+    "last_liquidity": 92103.09
    },
    {
     "trade_id": 247,
@@ -3760,8 +3764,8 @@
     "entry_liquidity": 36981.81,
     "stop": 0.00013036575,
     "target": 0.0002607315,
-    "last_price": 0.0002024,
-    "last_liquidity": 40118.92
+    "last_price": 0.0002083,
+    "last_liquidity": 40770.03
    },
    {
     "trade_id": 252,
@@ -3777,8 +3781,8 @@
     "entry_liquidity": 25139.73,
     "stop": 8.991525e-05,
     "target": 0.0001798305,
-    "last_price": 0.0001299,
-    "last_liquidity": 26369.14
+    "last_price": 0.0001564,
+    "last_liquidity": 29160.63
    },
    {
     "trade_id": 253,
@@ -3794,8 +3798,8 @@
     "entry_liquidity": 44677.66,
     "stop": 0.00027201825,
     "target": 0.0005440365,
-    "last_price": 0.0002979,
-    "last_liquidity": 40563.08
+    "last_price": 0.0003252,
+    "last_liquidity": 42541.81
    },
    {
     "trade_id": 254,
@@ -3811,8 +3815,8 @@
     "entry_liquidity": 71473.78,
     "stop": 0.00052487175,
     "target": 0.0010497435,
-    "last_price": 0.0006441,
-    "last_liquidity": 68600.02
+    "last_price": 0.000647,
+    "last_liquidity": 68915.45
    },
    {
     "trade_id": 255,
@@ -3828,8 +3832,8 @@
     "entry_liquidity": 151578.94,
     "stop": 0.0028671375000000002,
     "target": 0.0057342750000000005,
-    "last_price": 0.003931,
-    "last_liquidity": 154016.87
+    "last_price": 0.003791,
+    "last_liquidity": 151599.76
    }
   ],
   "closed": [
@@ -9294,9 +9298,162 @@
    [
     1796041740,
     244.64
+   ],
+   [
+    1796042965,
+    254.46
    ]
   ],
   "checks": [
+   {
+    "ts": 1796042965.2486868,
+    "gate": "check_launch",
+    "inputs": {
+     "mint": "9PGt6yqAW8XJPeBdfMzc2zxPqQeijGgyTahpK2Bppump",
+     "symbol": "birds",
+     "dex": "pumpswap",
+     "price": 0.0001658,
+     "liquidity": 28501.02,
+     "fdv": 165856,
+     "vol_h1": 25078.77,
+     "buys_h1": 259,
+     "sells_h1": 285,
+     "chg_h1": 12.78,
+     "chg_h6": 10.76,
+     "age_h": 44.02211120598846,
+     "url": "https://dexscreener.com/solana/8vymnxspxy6smzz31gctuoql1qtkkxrp1z4hzawiw3vk",
+     "mint_authority": false,
+     "freeze_authority": false,
+     "rug_score": 1,
+     "lp_locked_pct": 99.56516221201393,
+     "rug_danger": []
+    },
+    "choice": "verify_more",
+    "probabilities": {
+     "verify_more": 0.333,
+     "reject": 0.333,
+     "accept": 0.333
+    },
+    "confidence": 0.333,
+    "reasons": [
+     "1h volume 0.9x liquidity",
+     "momentum +13% 1h",
+     "LP 100% locked"
+    ],
+    "score": 3.0
+   },
+   {
+    "ts": 1796042965.2485723,
+    "gate": "check_launch",
+    "inputs": {
+     "mint": "E2EVwNGgkT6UHUEqpyeXkHBKAUVtTVESemohNrZngSC6",
+     "symbol": "SS",
+     "dex": "raydium",
+     "price": 5.21e-05,
+     "liquidity": 28804.75,
+     "fdv": 51775,
+     "vol_h1": 2439.79,
+     "buys_h1": 24,
+     "sells_h1": 13,
+     "chg_h1": 23.05,
+     "chg_h6": 20.14,
+     "age_h": 36.22211120598846,
+     "url": "https://dexscreener.com/solana/5bk3n192vahb4re8v38tzywfizuywhnpzdfshnn1tycs",
+     "mint_authority": false,
+     "freeze_authority": false,
+     "rug_score": 1,
+     "lp_locked_pct": 99.98957210425861,
+     "rug_danger": []
+    },
+    "choice": "verify_more",
+    "probabilities": {
+     "verify_more": 0.333,
+     "reject": 0.333,
+     "accept": 0.333
+    },
+    "confidence": 0.333,
+    "reasons": [
+     "buyers 24 vs sellers 13",
+     "momentum +23% 1h",
+     "LP 100% locked"
+    ],
+    "score": 3.0
+   },
+   {
+    "ts": 1796042965.2484114,
+    "gate": "check_launch",
+    "inputs": {
+     "mint": "7CnsR2KMVG9LyJg8GVEAX9HKKgYDUDdDmDM2sAuopump",
+     "symbol": "CHILLOKIT",
+     "dex": "pumpswap",
+     "price": 4.778e-05,
+     "liquidity": 29980.23,
+     "fdv": 47787,
+     "vol_h1": 1348359.29,
+     "buys_h1": 8533,
+     "sells_h1": 7457,
+     "chg_h1": 62.64,
+     "chg_h6": 62.64,
+     "age_h": 0.8537778726551268,
+     "url": "https://dexscreener.com/solana/f2opqvt9wxdhefjpnsnst43ul4gkyqwzb3kjhfnmft4c",
+     "mint_authority": false,
+     "freeze_authority": false,
+     "rug_score": 28,
+     "lp_locked_pct": 99.7591996405278,
+     "rug_danger": [
+      "Low Liquidity"
+     ]
+    },
+    "choice": "reject",
+    "probabilities": {
+     "reject": 0.965,
+     "verify_more": 0.018,
+     "accept": 0.018
+    },
+    "confidence": 0.965,
+    "reasons": [
+     "RugCheck danger: Low Liquidity"
+    ],
+    "score": null,
+    "final": true
+   },
+   {
+    "ts": 1796042965.2474823,
+    "gate": "check_launch",
+    "inputs": {
+     "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
+     "symbol": "XRP1000",
+     "dex": "pumpswap",
+     "price": 0.0002079,
+     "liquidity": 32588.89,
+     "fdv": 207920,
+     "vol_h1": 7312.74,
+     "buys_h1": 218,
+     "sells_h1": 158,
+     "chg_h1": -12.23,
+     "chg_h6": 7.68,
+     "age_h": 40.968777872655124,
+     "url": "https://dexscreener.com/solana/56yztoed2fafuakup6pcytvyw6quucngjerpcr9jxvfy",
+     "mint_authority": false,
+     "freeze_authority": false,
+     "rug_score": 1,
+     "lp_locked_pct": 99.90065211388074,
+     "rug_danger": []
+    },
+    "choice": "reject",
+    "probabilities": {
+     "verify_more": 0.117,
+     "reject": 0.867,
+     "accept": 0.016
+    },
+    "confidence": 0.867,
+    "reasons": [
+     "buyers 218 vs sellers 158",
+     "dumping -12% 1h",
+     "LP 100% locked"
+    ],
+    "score": 1.0
+   },
    {
     "ts": 1796040518.0168557,
     "gate": "check_launch",
@@ -10593,156 +10750,6 @@
      "liquidity $23,485 < $25,000"
     ],
     "score": null
-   },
-   {
-    "ts": 1796014970.6533487,
-    "gate": "check_launch",
-    "inputs": {
-     "mint": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
-     "symbol": "GROKTIMUS",
-     "dex": "pumpswap",
-     "price": 0.001126,
-     "liquidity": 78338.96,
-     "fdv": 1126221,
-     "vol_h1": 117125.09,
-     "buys_h1": 5531,
-     "sells_h1": 3562,
-     "chg_h1": 74.58,
-     "chg_h6": 258,
-     "age_h": 6.677942684359021,
-     "url": "https://dexscreener.com/solana/2ubbthuhap2oqd9619skz3nqcfxwsflqyn4mopnyqzjf",
-     "mint_authority": false,
-     "freeze_authority": false,
-     "rug_score": 1,
-     "lp_locked_pct": 100,
-     "rug_danger": []
-    },
-    "choice": "accept",
-    "probabilities": {
-     "verify_more": 0.117,
-     "reject": 0.016,
-     "accept": 0.867
-    },
-    "confidence": 0.867,
-    "reasons": [
-     "liquidity $78,339",
-     "1h volume 1.5x liquidity",
-     "buyers 5531 vs sellers 3562",
-     "momentum +75% 1h",
-     "LP 100% locked"
-    ],
-    "score": 5.0
-   },
-   {
-    "ts": 1796014970.653053,
-    "gate": "check_launch",
-    "inputs": {
-     "mint": "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump",
-     "symbol": "KarenBench",
-     "dex": "pumpswap",
-     "price": 0.00569,
-     "liquidity": 185650.93,
-     "fdv": 5689885,
-     "vol_h1": 180723.97,
-     "buys_h1": 5536,
-     "sells_h1": 3807,
-     "chg_h1": -13.08,
-     "chg_h6": 8.16,
-     "age_h": 30.428776017692353,
-     "url": "https://dexscreener.com/solana/8ghu9seox3skwthdmdz9glnr8tasbszjfycmfxztyuyl",
-     "mint_authority": false,
-     "freeze_authority": false,
-     "rug_score": 31,
-     "lp_locked_pct": 99.78517603299551,
-     "rug_danger": []
-    },
-    "choice": "reject",
-    "probabilities": {
-     "verify_more": 0.307,
-     "reject": 0.506,
-     "accept": 0.186
-    },
-    "confidence": 0.506,
-    "reasons": [
-     "liquidity $185,651",
-     "1h volume 1.0x liquidity",
-     "buyers 5536 vs sellers 3807",
-     "dumping -13% 1h",
-     "LP 100% locked"
-    ],
-    "score": 2.5
-   },
-   {
-    "ts": 1796013760.4779985,
-    "gate": "check_launch",
-    "inputs": {
-     "mint": "E2EVwNGgkT6UHUEqpyeXkHBKAUVtTVESemohNrZngSC6",
-     "symbol": "SS",
-     "dex": "raydium",
-     "price": 4.275e-05,
-     "liquidity": 26202.32,
-     "fdv": 42482,
-     "vol_h1": 2677.08,
-     "buys_h1": 50,
-     "sells_h1": 33,
-     "chg_h1": 3.97,
-     "chg_h6": -17.47,
-     "age_h": 28.108544679019186,
-     "url": "https://dexscreener.com/solana/5bk3n192vahb4re8v38tzywfizuywhnpzdfshnn1tycs",
-     "mint_authority": false,
-     "freeze_authority": false,
-     "rug_score": 1,
-     "lp_locked_pct": 99.98956172761105,
-     "rug_danger": []
-    },
-    "choice": "reject",
-    "probabilities": {
-     "verify_more": 0.245,
-     "reject": 0.665,
-     "accept": 0.09
-    },
-    "confidence": 0.665,
-    "reasons": [
-     "buyers 50 vs sellers 33",
-     "LP 100% locked"
-    ],
-    "score": 2.0
-   },
-   {
-    "ts": 1796013760.4778988,
-    "gate": "check_launch",
-    "inputs": {
-     "mint": "22xfCgu2A8mp8q7YjppsiChfHuvSJZPtSDEJbnWxpump",
-     "symbol": "Solve",
-     "dex": "pumpswap",
-     "price": 0.0001377,
-     "liquidity": 26995.71,
-     "fdv": 137753,
-     "vol_h1": 5391.8,
-     "buys_h1": 65,
-     "sells_h1": 104,
-     "chg_h1": 20.28,
-     "chg_h6": -44.72,
-     "age_h": 30.594378012352518,
-     "url": "https://dexscreener.com/solana/hdkluthml5xpxuywhbnt65me9bbhrt1drdkexgiwwmfu",
-     "mint_authority": false,
-     "freeze_authority": false,
-     "rug_score": 1,
-     "lp_locked_pct": 99.89988618653368,
-     "rug_danger": []
-    },
-    "choice": "reject",
-    "probabilities": {
-     "verify_more": 0.029,
-     "reject": 0.97,
-     "accept": 0.001
-    },
-    "confidence": 0.97,
-    "reasons": [
-     "sellers dominate (104 vs 65)",
-     "LP 100% locked"
-    ],
-    "score": -0.5
    }
   ],
   "watching": 76,
