@@ -1,6 +1,6 @@
 {
- "wallet": 172.58577031738875,
- "next_id": 249,
+ "wallet": 122.58577031738875,
+ "next_id": 251,
  "open": {
   "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ": {
    "trade_id": 244,
@@ -16,8 +16,8 @@
    "entry_liquidity": 37365.7,
    "stop": 0.00012771450000000003,
    "target": 0.00025542900000000005,
-   "last_price": 0.0001536,
-   "last_liquidity": 36348.14
+   "last_price": 0.000158,
+   "last_liquidity": 36884.55
   },
   "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": {
    "trade_id": 246,
@@ -33,8 +33,8 @@
    "entry_liquidity": 78338.96,
    "stop": 0.0008529449999999999,
    "target": 0.0017058899999999998,
-   "last_price": 0.001245,
-   "last_liquidity": 82503.46
+   "last_price": 0.001305,
+   "last_liquidity": 84425.62
   },
   "2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX": {
    "trade_id": 247,
@@ -50,8 +50,8 @@
    "entry_liquidity": 36981.81,
    "stop": 0.00013036575,
    "target": 0.0002607315,
-   "last_price": 0.0001526,
-   "last_liquidity": 34672.41
+   "last_price": 0.0001669,
+   "last_liquidity": 36338.19
   },
   "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": {
    "trade_id": 248,
@@ -67,7 +67,40 @@
    "entry_liquidity": 183073.76,
    "stop": 0.00419352,
    "target": 0.00838704,
-   "last_price": 0.005536
+   "last_price": 0.005351,
+   "last_liquidity": 179818.98
+  },
+  "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": {
+   "trade_id": 249,
+   "pair": "Fortnite2/USD",
+   "mint": "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
+   "url": "https://dexscreener.com/solana/14dejfkupjarfbkzvj6kjzpslh2xxir8kyg6g2zn59r9",
+   "is_short": false,
+   "open_rate": 0.000912535,
+   "open_ts": 1796019849.9117367,
+   "stake": 25,
+   "amount": 27396.20946045905,
+   "open_date": "2026-11-30T06:24:09.911737+00:00",
+   "entry_liquidity": 81439.48,
+   "stop": 0.00068440125,
+   "target": 0.0013688025,
+   "last_price": 0.0009035
+  },
+  "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump": {
+   "trade_id": 250,
+   "pair": "DUCK/USD",
+   "mint": "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump",
+   "url": "https://dexscreener.com/solana/gdbzqt72uqyk4kdgzvm4oifs9anqzah7zxnqoyxtjz23",
+   "is_short": false,
+   "open_rate": 0.0001818,
+   "open_ts": 1796019849.9117367,
+   "stake": 25,
+   "amount": 137513.7513751375,
+   "open_date": "2026-11-30T06:24:09.911737+00:00",
+   "entry_liquidity": 30901.57,
+   "stop": 0.00013635,
+   "target": 0.0002727,
+   "last_price": 0.00018
   }
  },
  "closed": [
@@ -8369,14 +8402,6 @@
   }
  ],
  "watch": {
-  "34j6vEuFRaPsmnHXKk7eDchQgtpadHjKvYfHppurpump": {
-   "first_seen": 1795933127.2198918,
-   "symbol": "INTERNET",
-   "path": [],
-   "last_check": 1795933127.2198918,
-   "last_choice": "reject",
-   "final": false
-  },
   "EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump": {
    "first_seen": 1795935569.8975265,
    "symbol": "SPSC",
@@ -8584,6 +8609,10 @@
     [
      1796018629,
      3.763e-05
+    ],
+    [
+     1796019849,
+     4.04e-05
     ]
    ],
    "last_check": 1796014967.5936637,
@@ -8613,7 +8642,7 @@
    "first_seen": 1795938000.0499942,
    "symbol": "USD1",
    "path": [],
-   "last_check": 1796016208.401228,
+   "last_check": 1796019849.9117367,
    "last_choice": "reject",
    "final": false
   },
@@ -8856,6 +8885,10 @@
     [
      1796018629,
      8.701e-06
+    ],
+    [
+     1796019849,
+     8.279e-06
     ]
    ],
    "last_check": 1795993147.9101434,
@@ -9084,6 +9117,10 @@
     [
      1796018629,
      0.0006872
+    ],
+    [
+     1796019849,
+     0.0006434
     ]
    ],
    "last_check": 1795976901.7465713,
@@ -9296,6 +9333,10 @@
     [
      1796018629,
      1.864e-06
+    ],
+    [
+     1796019849,
+     1.864e-06
     ]
    ],
    "last_check": 1795961090.9591494,
@@ -9476,6 +9517,10 @@
     [
      1796018629,
      0.0002014
+    ],
+    [
+     1796019849,
+     0.000213
     ]
    ],
    "last_check": 1796017414.442617,
@@ -9660,6 +9705,10 @@
     [
      1796018629,
      9.282e-05
+    ],
+    [
+     1796019849,
+     9.426e-05
     ]
    ],
    "last_check": 1796017414.442617,
@@ -9681,7 +9730,7 @@
    "first_seen": 1795964746.6059275,
    "symbol": "EMMA",
    "path": [],
-   "last_check": 1796016208.401228,
+   "last_check": 1796019849.9117367,
    "last_choice": "reject",
    "final": false
   },
@@ -9824,6 +9873,10 @@
     [
      1796018629,
      0.0001526
+    ],
+    [
+     1796019849,
+     0.0001669
     ]
    ],
    "last_check": 1796017414.442617,
@@ -9837,7 +9890,7 @@
    "first_seen": 1795967196.5674257,
    "symbol": "POTTER",
    "path": [],
-   "last_check": 1796016208.401228,
+   "last_check": 1796019849.9117367,
    "last_choice": "reject",
    "final": false
   },
@@ -9952,6 +10005,10 @@
     [
      1796018629,
      9.59e-05
+    ],
+    [
+     1796019849,
+     0.0001079
     ]
    ],
    "last_check": 1796017414.442617,
@@ -10112,6 +10169,10 @@
     [
      1796018629,
      0.0001536
+    ],
+    [
+     1796019849,
+     0.000158
     ]
    ],
    "last_check": 1795990728.982951,
@@ -10240,6 +10301,10 @@
     [
      1796018629,
      2.088e-05
+    ],
+    [
+     1796019849,
+     2.184e-05
     ]
    ],
    "last_check": 1796018629.035676,
@@ -10364,6 +10429,10 @@
     [
      1796018629,
      7.47e-05
+    ],
+    [
+     1796019849,
+     6.321e-05
     ]
    ],
    "last_check": 1796017414.442617,
@@ -10476,6 +10545,10 @@
     [
      1796018629,
      0.0001969
+    ],
+    [
+     1796019849,
+     0.0001831
     ]
    ],
    "last_check": 1796017414.442617,
@@ -10513,7 +10586,7 @@
    "first_seen": 1795990728.982951,
    "symbol": "Spud",
    "path": [],
-   "last_check": 1796016208.401228,
+   "last_check": 1796019849.9117367,
    "last_choice": "reject",
    "final": false
   },
@@ -10529,7 +10602,7 @@
    "first_seen": 1795993147.9101434,
    "symbol": "SANTA",
    "path": [],
-   "last_check": 1796016208.401228,
+   "last_check": 1796019849.9117367,
    "last_choice": "reject",
    "final": false
   },
@@ -10600,6 +10673,10 @@
     [
      1796018629,
      1.619e-06
+    ],
+    [
+     1796019849,
+     1.619e-06
     ]
    ],
    "last_check": 1796008890.7529333,
@@ -10629,7 +10706,7 @@
    "first_seen": 1795995553.246844,
    "symbol": "SBB",
    "path": [],
-   "last_check": 1796016208.401228,
+   "last_check": 1796019849.9117367,
    "last_choice": "reject",
    "final": false
   },
@@ -10664,6 +10741,10 @@
     [
      1796018629,
      0.001245
+    ],
+    [
+     1796019849,
+     0.001305
     ]
    ],
    "last_check": 1796014967.5936637,
@@ -10692,6 +10773,10 @@
     [
      1796018629,
      0.0003923
+    ],
+    [
+     1796019849,
+     0.0003693
     ]
    ],
    "last_check": 1796017414.442617,
@@ -10720,7 +10805,12 @@
   "4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump": {
    "first_seen": 1796000419.453614,
    "symbol": "fuck",
-   "path": [],
+   "path": [
+    [
+     1796019849,
+     0.0001342
+    ]
+   ],
    "last_check": 1796018629.035676,
    "last_choice": "verify_more",
    "final": false,
@@ -10787,6 +10877,10 @@
     [
      1796018629,
      4.315e-05
+    ],
+    [
+     1796019849,
+     4.325e-05
     ]
    ],
    "last_check": 1796017414.442617,
@@ -10808,7 +10902,7 @@
    "first_seen": 1796005257.1370473,
    "symbol": "ELF",
    "path": [],
-   "last_check": 1796016208.401228,
+   "last_check": 1796019849.9117367,
    "last_choice": "reject",
    "final": false
   },
@@ -10840,7 +10934,7 @@
    "first_seen": 1796010088.822135,
    "symbol": "TOYS",
    "path": [],
-   "last_check": 1796016208.401228,
+   "last_check": 1796019849.9117367,
    "last_choice": "reject",
    "final": false
   },
@@ -10859,6 +10953,10 @@
     [
      1796018629,
      0.005536
+    ],
+    [
+     1796019849,
+     0.005351
     ]
    ],
    "last_check": 1796018629.035676,
@@ -10895,6 +10993,10 @@
     [
      1796018629,
      2.75
+    ],
+    [
+     1796019849,
+     2.74
     ]
    ],
    "last_check": 1796017414.442617,
@@ -10908,9 +11010,12 @@
    "first_seen": 1796016208.401228,
    "symbol": "Fortnite2",
    "path": [],
-   "last_check": 1796016208.401228,
-   "last_choice": "verify_more",
-   "final": false
+   "last_check": 1796019849.9117367,
+   "last_choice": "accept",
+   "final": false,
+   "first_score": 3.5,
+   "first_choice": "accept",
+   "entry_price": 0.0009035
   },
   "bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": {
    "first_seen": 1796016208.401228,
@@ -10924,15 +11029,18 @@
    "first_seen": 1796016208.401228,
    "symbol": "DUCK",
    "path": [],
-   "last_check": 1796016208.401228,
-   "last_choice": "reject",
-   "final": false
+   "last_check": 1796019849.9117367,
+   "last_choice": "accept",
+   "final": false,
+   "first_score": 4.0,
+   "first_choice": "accept",
+   "entry_price": 0.00018
   },
   "2ivZ5tAGejZ8kABgEN22jNcFeXBZ64MSfFdYV8MFiTTK": {
    "first_seen": 1796016208.401228,
    "symbol": "TikTok",
    "path": [],
-   "last_check": 1796016208.401228,
+   "last_check": 1796019849.9117367,
    "last_choice": "reject",
    "final": false
   },
@@ -10949,6 +11057,14 @@
    "symbol": "Fireball",
    "path": [],
    "last_check": 1796018629.035676,
+   "last_choice": "reject",
+   "final": false
+  },
+  "4MVguQ3RCrn3DVwkk1JMyXLd7jXNtCMKMV8LEmQjpump": {
+   "first_seen": 1796019849.9117367,
+   "symbol": "Miner",
+   "path": [],
+   "last_check": 1796019849.9117367,
    "last_choice": "reject",
    "final": false
   }
