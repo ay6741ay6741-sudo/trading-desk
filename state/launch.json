@@ -1,5 +1,5 @@
 {
- "wallet": 13.445533180092752,
+ "wallet": 28.48459568009275,
  "next_id": 268,
  "open": {
   "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": {
@@ -16,8 +16,8 @@
    "entry_liquidity": 78338.96,
    "stop": 0.0008529449999999999,
    "target": 0.0017058899999999998,
-   "last_price": 0.001049,
-   "last_liquidity": 76836.18
+   "last_price": 0.001143,
+   "last_liquidity": 80559.46
   },
   "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": {
    "trade_id": 264,
@@ -33,8 +33,8 @@
    "entry_liquidity": 142056.8,
    "stop": 0.0025202025,
    "target": 0.005040405,
-   "last_price": 0.003468,
-   "last_liquidity": 145424.21
+   "last_price": 0.003448,
+   "last_liquidity": 145467.32
   },
   "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": {
    "trade_id": 265,
@@ -50,24 +50,8 @@
    "entry_liquidity": 54404.68,
    "stop": 0.00031398375,
    "target": 0.0006279675,
-   "last_price": 0.0003965,
-   "last_liquidity": 53785.4
-  },
-  "FTbU9ouTeyXK7jS3GDWksjNjoRgX1Rv967VcQdsjpump": {
-   "trade_id": 267,
-   "pair": "DERP/USD",
-   "mint": "FTbU9ouTeyXK7jS3GDWksjNjoRgX1Rv967VcQdsjpump",
-   "url": "https://dexscreener.com/solana/ekykimt9h1nu4nyyrxoty5nbt4frvar6hayz588zgils",
-   "is_short": false,
-   "open_rate": 0.000232704,
-   "open_ts": 1796072120.2365305,
-   "stake": 25,
-   "amount": 107432.61826182618,
-   "open_date": "2026-11-30T20:55:20.236531+00:00",
-   "entry_liquidity": 32902.48,
-   "stop": 0.000174528,
-   "target": 0.000349056,
-   "last_price": 0.0002304
+   "last_price": 0.0003875,
+   "last_liquidity": 53282.58
   }
  },
  "closed": [
@@ -9012,6 +8996,40 @@
      "filled": 72481.62590783236
     }
    ]
+  },
+  {
+   "trade_id": 267,
+   "pair": "DERP/USD",
+   "mint": "FTbU9ouTeyXK7jS3GDWksjNjoRgX1Rv967VcQdsjpump",
+   "url": "https://dexscreener.com/solana/ekykimt9h1nu4nyyrxoty5nbt4frvar6hayz588zgils",
+   "is_short": false,
+   "open_rate": 0.000232704,
+   "open_ts": 1796072120.2365305,
+   "stake": 25,
+   "amount": 107432.61826182618,
+   "open_date": "2026-11-30T20:55:20.236531+00:00",
+   "entry_liquidity": 32902.48,
+   "stop": 0.000174528,
+   "target": 0.000349056,
+   "last_price": 0.0001414,
+   "last_liquidity": 25666.47,
+   "is_open": false,
+   "close_rate": 0.00013998599999999998,
+   "close_timestamp": 1796073342033.2676,
+   "close_date": "2026-11-30T21:15:42.033267+00:00",
+   "close_profit": -0.398438,
+   "profit_abs": -9.9609,
+   "exit_reason": "stop_loss",
+   "orders": [
+    {
+     "status": "closed",
+     "filled": 107432.61826182618
+    },
+    {
+     "status": "closed",
+     "filled": 107432.61826182618
+    }
+   ]
   }
  ],
  "watch": {
@@ -9262,6 +9280,10 @@
     [
      1796072120,
      2.499e-05
+    ],
+    [
+     1796073342,
+     2.675e-05
     ]
    ],
    "last_check": 1796070906.5513122,
@@ -9530,6 +9552,10 @@
     [
      1796072120,
      0.0001374
+    ],
+    [
+     1796073342,
+     0.0001466
     ]
    ],
    "last_check": 1796064827.0216813,
@@ -9690,6 +9716,10 @@
     [
      1796072120,
      7.577e-05
+    ],
+    [
+     1796073342,
+     8.73e-05
     ]
    ],
    "last_check": 1796053863.0652008,
@@ -9703,7 +9733,7 @@
    "first_seen": 1795988299.1480205,
    "symbol": "AURA",
    "path": [],
-   "last_check": 1796069697.188799,
+   "last_check": 1796073342.0332675,
    "last_choice": "reject",
    "final": false
   },
@@ -9711,7 +9741,7 @@
    "first_seen": 1795988299.1480205,
    "symbol": "Cooke",
    "path": [],
-   "last_check": 1796069697.188799,
+   "last_check": 1796073342.0332675,
    "last_choice": "reject",
    "final": false
   },
@@ -9962,6 +9992,10 @@
     [
      1796072120,
      1.625e-06
+    ],
+    [
+     1796073342,
+     1.655e-06
     ]
    ],
    "last_check": 1796008890.7529333,
@@ -10182,6 +10216,10 @@
     [
      1796072120,
      0.001049
+    ],
+    [
+     1796073342,
+     0.001143
     ]
    ],
    "last_check": 1796014967.5936637,
@@ -10365,6 +10403,10 @@
     ],
     [
      1796072120,
+     1.373e-06
+    ],
+    [
+     1796073342,
      1.373e-06
     ]
    ],
@@ -10550,6 +10592,10 @@
     [
      1796072120,
      0.0002401
+    ],
+    [
+     1796073342,
+     0.0001992
     ]
    ],
    "last_check": 1796070906.5513122,
@@ -10774,9 +10820,13 @@
     [
      1796072120,
      3.351e-05
+    ],
+    [
+     1796073342,
+     3.354e-05
     ]
    ],
-   "last_check": 1796069697.188799,
+   "last_check": 1796073342.0332675,
    "last_choice": "reject",
    "final": false,
    "first_score": 2.0,
@@ -10795,7 +10845,7 @@
    "first_seen": 1796005257.1370473,
    "symbol": "ELF",
    "path": [],
-   "last_check": 1796069697.188799,
+   "last_check": 1796073342.0332675,
    "last_choice": "reject",
    "final": false
   },
@@ -11002,6 +11052,10 @@
     [
      1796072120,
      0.003468
+    ],
+    [
+     1796073342,
+     0.003448
     ]
    ],
    "last_check": 1796063600.1189578,
@@ -11194,9 +11248,13 @@
     [
      1796072120,
      3.091
+    ],
+    [
+     1796073342,
+     3.16
     ]
    ],
-   "last_check": 1796069697.188799,
+   "last_check": 1796073342.0332675,
    "last_choice": "reject",
    "first_score": 1.5,
    "first_choice": "reject",
@@ -11358,9 +11416,13 @@
     [
      1796072120,
      0.0001455
+    ],
+    [
+     1796073342,
+     0.0001319
     ]
    ],
-   "last_check": 1796069697.188799,
+   "last_check": 1796073342.0332675,
    "last_choice": "reject",
    "final": false,
    "first_score": 3.5,
@@ -11530,6 +11592,10 @@
     [
      1796072120,
      4.107e-05
+    ],
+    [
+     1796073342,
+     3.709e-05
     ]
    ],
    "last_check": 1796070906.5513122,
@@ -11607,7 +11673,7 @@
    "first_seen": 1796031998.8808868,
    "symbol": "RIKU",
    "path": [],
-   "last_check": 1796069697.188799,
+   "last_check": 1796073342.0332675,
    "last_choice": "reject",
    "final": false
   },
@@ -11730,6 +11796,10 @@
     [
      1796072120,
      1.729e-06
+    ],
+    [
+     1796073342,
+     1.729e-06
     ]
    ],
    "last_check": 1796044171.2876236,
@@ -11834,6 +11904,10 @@
     [
      1796072120,
      0.0003965
+    ],
+    [
+     1796073342,
+     0.0003875
     ]
    ],
    "last_check": 1796063600.1189578,
@@ -11893,6 +11967,10 @@
     ],
     [
      1796072120,
+     1.407e-06
+    ],
+    [
+     1796073342,
      1.407e-06
     ]
    ],
@@ -11955,7 +12033,7 @@
    "first_seen": 1796055085.1568859,
    "symbol": "Solve",
    "path": [],
-   "last_check": 1796069697.188799,
+   "last_check": 1796073342.0332675,
    "last_choice": "reject",
    "final": false
   },
@@ -12006,6 +12084,10 @@
     [
      1796072120,
      2.649e-05
+    ],
+    [
+     1796073342,
+     2.364e-05
     ]
    ],
    "last_check": 1796070906.5513122,
@@ -12054,9 +12136,13 @@
     [
      1796072120,
      0.0001397
+    ],
+    [
+     1796073342,
+     0.0001341
     ]
    ],
-   "last_check": 1796069697.188799,
+   "last_check": 1796073342.0332675,
    "last_choice": "reject",
    "first_score": 2.0,
    "first_choice": "reject",
@@ -12067,7 +12153,7 @@
    "first_seen": 1796056303.1772406,
    "symbol": "DELIA",
    "path": [],
-   "last_check": 1796069697.188799,
+   "last_check": 1796073342.0332675,
    "last_choice": "reject",
    "final": false
   },
@@ -12102,6 +12188,10 @@
     [
      1796072120,
      1.395e-06
+    ],
+    [
+     1796073342,
+     1.398e-06
     ]
    ],
    "last_check": 1796061169.9829051,
@@ -12137,6 +12227,10 @@
     ],
     [
      1796072120,
+     1.385e-06
+    ],
+    [
+     1796073342,
      1.385e-06
     ]
    ],
@@ -12182,6 +12276,10 @@
     [
      1796072120,
      1.46e-06
+    ],
+    [
+     1796073342,
+     1.483e-06
     ]
    ],
    "last_check": 1796063600.1189578,
@@ -12210,10 +12308,14 @@
     [
      1796072120,
      0.0002305
+    ],
+    [
+     1796073342,
+     0.0002218
     ]
    ],
-   "last_check": 1796069697.188799,
-   "last_choice": "verify_more",
+   "last_check": 1796073342.0332675,
+   "last_choice": "reject",
    "first_score": 4.0,
    "first_choice": "accept",
    "entry_price": 0.0001403,
@@ -12238,9 +12340,13 @@
     [
      1796072120,
      4.115e-05
+    ],
+    [
+     1796073342,
+     4.04e-05
     ]
    ],
-   "last_check": 1796069697.188799,
+   "last_check": 1796073342.0332675,
    "last_choice": "reject",
    "first_score": 0.0,
    "first_choice": "reject",
@@ -12274,7 +12380,12 @@
   "FTbU9ouTeyXK7jS3GDWksjNjoRgX1Rv967VcQdsjpump": {
    "first_seen": 1796072120.2365305,
    "symbol": "DERP",
-   "path": [],
+   "path": [
+    [
+     1796073342,
+     0.0001414
+    ]
+   ],
    "last_check": 1796072120.2365305,
    "last_choice": "accept",
    "first_score": 4.0,
