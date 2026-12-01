@@ -1,5 +1,5 @@
 {
- "updated": 1796116996.1497893,
+ "updated": 1796118195.324164,
  "limits": {
   "pairs": [
    "BONK/USD",
@@ -44,7 +44,7 @@
   ]
  },
  "wallet": 984.6237515301808,
- "equity_now": 985.8102022606985,
+ "equity_now": 985.8217645048202,
  "open": [
   {
    "trade_id": 15,
@@ -2787,58 +2787,62 @@
   [
    1796116992,
    985.81
+  ],
+  [
+   1796118192,
+   985.82
   ]
  ],
  "scout": {
-  "ts": 1796116983.9244723,
+  "ts": 1796118185.5675704,
   "pairs": {
    "BONK/USD": {
-    "last": 2.18e-06,
-    "change_24h": 0.04807692307692313,
+    "last": 2.19e-06,
+    "change_24h": 0.05288461538461542,
     "funding": 0.0001,
-    "open_interest": 507527000000.0
+    "open_interest": 509014900000.0
    },
    "WIF/USD": {
-    "last": 0.13935,
-    "change_24h": 0.02803393581704161,
+    "last": 0.1397,
+    "change_24h": 0.030616008852821786,
     "funding": 5e-05,
-    "open_interest": 24874809.0
+    "open_interest": 24916990.0
    },
    "POPCAT/USD": {
-    "last": 0.02815,
-    "change_24h": 0.030003658982802772,
+    "last": 0.02823,
+    "change_24h": 0.03863134657836653,
     "funding": 5e-05,
-    "open_interest": 9186040.0
+    "open_interest": 9182870.0
    },
    "PENGU/USD": {
-    "last": 0.004492,
-    "change_24h": 0.04319554110543433,
-    "funding": 4.20414983978e-05,
-    "open_interest": 1049382600.0
+    "last": 0.004517,
+    "change_24h": 0.05095393206142407,
+    "funding": 5e-05,
+    "open_interest": 1049586900.0
    },
    "TRUMP/USD": {
-    "last": 0.7688,
-    "change_24h": 0.10143266475644719,
-    "funding": -0.0001443497059305,
-    "open_interest": 15820738.0
+    "last": 0.7791,
+    "change_24h": 0.11618911174785107,
+    "funding": -0.0001345204927824,
+    "open_interest": 15675833.2
    },
    "FARTCOIN/USD": {
-    "last": 0.08493,
-    "change_24h": 0.07302590018951371,
+    "last": 0.08531,
+    "change_24h": 0.0767386091127098,
     "funding": 5e-05,
-    "open_interest": 20509349.0
+    "open_interest": 20341723.0
    },
    "PNUT/USD": {
-    "last": 0.028,
-    "change_24h": 0.07858243451463798,
+    "last": 0.02821,
+    "change_24h": 0.08792903972232935,
     "funding": 5e-05,
-    "open_interest": 35014880.0
+    "open_interest": 35033890.0
    },
    "MOODENG/USD": {
-    "last": 0.029727,
-    "change_24h": 0.047057166003311,
+    "last": 0.029575,
+    "change_24h": 0.0418868456281265,
     "funding": 5e-05,
-    "open_interest": 30771870.0
+    "open_interest": 30758490.0
    }
   }
  },
@@ -3963,7 +3967,7 @@
  "reports": [
   {
    "day": "2026-12-01",
-   "text": "## 00:00 desk run\n- signal PNUT/USD long @ 0.02839: **reject** (79%) - volume 1.64x 20-day avg, against trend, funding neutral 0.0050%\n\n## 00:21 launch desk\n- launch ELBOCA (5.7h old, liq $28,526): **accept** (66%) - 1h volume 0.9x liquidity, buyers 2608 vs sellers 641, momentum +22% 1h, LP 100% locked\n\n## 00:41 launch desk\n- LAUNCH CLOSED #269 GROKTIMUS/USD: stop_loss, -37.18% ($-9.29)\n- launch FI (4.7h old, liq $71,670): **accept** (87%) - liquidity $71,670, 1h volume 1.1x liquidity, buyers 2349 vs sellers 836, momentum +7% 1h, LP 100% locked\n- LAUNCH OPENED #276 FI/USD $25 @ $0.000969802\n\n## 01:01 launch desk\n- launch SICLA (2.3h old, liq $82,957): **accept** (79%) - liquidity $82,957, 1h volume 3.4x liquidity, buyers 7016 vs sellers 4535, momentum +166% 1h, LP 100% locked\n\n## 01:21 launch desk\n- launch LMSM (2.7h old, liq $34,436): **accept** (66%) - 1h volume 7.3x liquidity, buyers 2673 vs sellers 2108, momentum +186% 1h, LP 100% locked\n\n## 01:41 launch desk\n- launch GROKTIMUS (32.3h old, liq $85,691): **accept** (66%) - liquidity $85,691, 1h volume 0.6x liquidity, buyers 6712 vs sellers 2640, LP 100% locked\n\n## 02:01 launch desk\n- launch SICLA (3.3h old, liq $80,589): **accept** (51%) - liquidity $80,589, 1h volume 0.8x liquidity, buyers 7471 vs sellers 5713, LP 100% locked\n\n## 02:41 launch desk\n- launch GROKTIMUS (33.3h old, liq $86,077): **accept** (66%) - liquidity $86,077, 1h volume 0.7x liquidity, buyers 6438 vs sellers 3393, LP 100% locked\n\n## 03:01 launch desk\n- launch SICLA (4.3h old, liq $82,886): **accept** (79%) - liquidity $82,886, 1h volume 0.6x liquidity, buyers 6760 vs sellers 4973, momentum +2% 1h, LP 100% locked\n\n## 03:42 launch desk\n- launch xoxa (2.4h old, liq $28,959): **accept** (66%) - 1h volume 2.9x liquidity, buyers 1834 vs sellers 1302, momentum +89% 1h, LP 100% locked\n\n## 04:02 launch desk\n- launch SICLA (5.3h old, liq $87,214): **accept** (79%) - liquidity $87,214, 1h volume 0.6x liquidity, buyers 7194 vs sellers 5337, momentum +10% 1h, LP 100% locked\n\n"
+   "text": "## 00:00 desk run\n- signal PNUT/USD long @ 0.02839: **reject** (79%) - volume 1.64x 20-day avg, against trend, funding neutral 0.0050%\n\n## 00:21 launch desk\n- launch ELBOCA (5.7h old, liq $28,526): **accept** (66%) - 1h volume 0.9x liquidity, buyers 2608 vs sellers 641, momentum +22% 1h, LP 100% locked\n\n## 00:41 launch desk\n- LAUNCH CLOSED #269 GROKTIMUS/USD: stop_loss, -37.18% ($-9.29)\n- launch FI (4.7h old, liq $71,670): **accept** (87%) - liquidity $71,670, 1h volume 1.1x liquidity, buyers 2349 vs sellers 836, momentum +7% 1h, LP 100% locked\n- LAUNCH OPENED #276 FI/USD $25 @ $0.000969802\n\n## 01:01 launch desk\n- launch SICLA (2.3h old, liq $82,957): **accept** (79%) - liquidity $82,957, 1h volume 3.4x liquidity, buyers 7016 vs sellers 4535, momentum +166% 1h, LP 100% locked\n\n## 01:21 launch desk\n- launch LMSM (2.7h old, liq $34,436): **accept** (66%) - 1h volume 7.3x liquidity, buyers 2673 vs sellers 2108, momentum +186% 1h, LP 100% locked\n\n## 01:41 launch desk\n- launch GROKTIMUS (32.3h old, liq $85,691): **accept** (66%) - liquidity $85,691, 1h volume 0.6x liquidity, buyers 6712 vs sellers 2640, LP 100% locked\n\n## 02:01 launch desk\n- launch SICLA (3.3h old, liq $80,589): **accept** (51%) - liquidity $80,589, 1h volume 0.8x liquidity, buyers 7471 vs sellers 5713, LP 100% locked\n\n## 02:41 launch desk\n- launch GROKTIMUS (33.3h old, liq $86,077): **accept** (66%) - liquidity $86,077, 1h volume 0.7x liquidity, buyers 6438 vs sellers 3393, LP 100% locked\n\n## 03:01 launch desk\n- launch SICLA (4.3h old, liq $82,886): **accept** (79%) - liquidity $82,886, 1h volume 0.6x liquidity, buyers 6760 vs sellers 4973, momentum +2% 1h, LP 100% locked\n\n## 03:42 launch desk\n- launch xoxa (2.4h old, liq $28,959): **accept** (66%) - 1h volume 2.9x liquidity, buyers 1834 vs sellers 1302, momentum +89% 1h, LP 100% locked\n\n## 04:02 launch desk\n- launch SICLA (5.3h old, liq $87,214): **accept** (79%) - liquidity $87,214, 1h volume 0.6x liquidity, buyers 7194 vs sellers 5337, momentum +10% 1h, LP 100% locked\n\n## 04:43 launch desk\n- LAUNCH CLOSED #264 KarenBench/USD: stop_loss, -30.38% ($-7.60)\n- launch GROKTIMUS (35.4h old, liq $83,003): **accept** (66%) - liquidity $83,003, 1h volume 0.7x liquidity, buyers 7160 vs sellers 2252, LP 100% locked\n- LAUNCH OPENED #277 GROKTIMUS/USD $25 @ $0.00114029\n\n"
   },
   {
    "day": "2026-11-30",
@@ -3995,26 +3999,9 @@
    ],
    "paper_only": true
   },
-  "wallet": 14.062180718023917,
-  "equity_now": 117.38040071469956,
+  "wallet": 6.466808917543595,
+  "equity_now": 110.63911380460638,
   "open": [
-   {
-    "trade_id": 264,
-    "pair": "KarenBench/USD",
-    "mint": "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump",
-    "url": "https://dexscreener.com/solana/8ghu9seox3skwthdmdz9glnr8tasbszjfycmfxztyuyl",
-    "is_short": false,
-    "open_rate": 0.0033602700000000003,
-    "open_ts": 1796063600.1189578,
-    "stake": 25,
-    "amount": 7439.8783431093325,
-    "open_date": "2026-11-30T18:33:20.118958+00:00",
-    "entry_liquidity": 142056.8,
-    "stop": 0.0025202025,
-    "target": 0.005040405,
-    "last_price": 0.003661,
-    "last_liquidity": 153278.02
-   },
    {
     "trade_id": 273,
     "pair": "INFINITE/USD",
@@ -4029,8 +4016,8 @@
     "entry_liquidity": 63887.25,
     "stop": 0.00039132450000000003,
     "target": 0.0007826490000000001,
-    "last_price": 0.0005237,
-    "last_liquidity": 64626.86
+    "last_price": 0.0005535,
+    "last_liquidity": 66655.67
    },
    {
     "trade_id": 275,
@@ -4046,8 +4033,8 @@
     "entry_liquidity": 73859.56,
     "stop": 0.0007392442500000001,
     "target": 0.0014784885000000002,
-    "last_price": 0.00113,
-    "last_liquidity": 81062.31
+    "last_price": 0.001169,
+    "last_liquidity": 82721.08
    },
    {
     "trade_id": 276,
@@ -4063,45 +4050,27 @@
     "entry_liquidity": 71669.79,
     "stop": 0.0007273515000000001,
     "target": 0.0014547030000000001,
-    "last_price": 0.0009066,
-    "last_liquidity": 70113.69
+    "last_price": 0.0009427,
+    "last_liquidity": 71770.53
+   },
+   {
+    "trade_id": 277,
+    "pair": "GROKTIMUS/USD",
+    "mint": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
+    "url": "https://dexscreener.com/solana/2ubbthuhap2oqd9619skz3nqcfxwsflqyn4mopnyqzjf",
+    "is_short": false,
+    "open_rate": 0.00114029,
+    "open_ts": 1796118192.6793132,
+    "stake": 25,
+    "amount": 21924.247340588798,
+    "open_date": "2026-12-01T09:43:12.679313+00:00",
+    "entry_liquidity": 83003.26,
+    "stop": 0.0008552175,
+    "target": 0.001710435,
+    "last_price": 0.001129
    }
   ],
   "closed": [
-   {
-    "trade_id": 175,
-    "pair": "Fireball/USD",
-    "mint": "B9wbjDJ4FbHMsZmoXAkJSTAwuePaJUKbySvnK5zApump",
-    "url": "https://dexscreener.com/solana/dnxt5j7r1atknh23rsbwyuuc9neixsxbgfrlbmbnmks2",
-    "is_short": false,
-    "open_rate": 0.00104434,
-    "open_ts": 1795800579.43584,
-    "stake": 25,
-    "amount": 23938.564069172877,
-    "open_date": "2026-11-27T17:29:39.435840+00:00",
-    "entry_liquidity": 73609.81,
-    "stop": 0.000783255,
-    "target": 0.00156651,
-    "last_price": 0.0007736,
-    "last_liquidity": 63271.07,
-    "is_open": false,
-    "close_rate": 0.000765864,
-    "close_timestamp": 1795801798412.9587,
-    "close_date": "2026-11-27T17:49:58.412959+00:00",
-    "close_profit": -0.266653,
-    "profit_abs": -6.6663,
-    "exit_reason": "stop_loss",
-    "orders": [
-     {
-      "status": "closed",
-      "filled": 23938.564069172877
-     },
-     {
-      "status": "closed",
-      "filled": 23938.564069172877
-     }
-    ]
-   },
    {
     "trade_id": 176,
     "pair": "Elfball/USD",
@@ -7467,6 +7436,40 @@
       "filled": 13570.435990967517
      }
     ]
+   },
+   {
+    "trade_id": 264,
+    "pair": "KarenBench/USD",
+    "mint": "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump",
+    "url": "https://dexscreener.com/solana/8ghu9seox3skwthdmdz9glnr8tasbszjfycmfxztyuyl",
+    "is_short": false,
+    "open_rate": 0.0033602700000000003,
+    "open_ts": 1796063600.1189578,
+    "stake": 25,
+    "amount": 7439.8783431093325,
+    "open_date": "2026-11-30T18:33:20.118958+00:00",
+    "entry_liquidity": 142056.8,
+    "stop": 0.0025202025,
+    "target": 0.005040405,
+    "last_price": 0.002363,
+    "last_liquidity": 123408.97,
+    "is_open": false,
+    "close_rate": 0.00233937,
+    "close_timestamp": 1796118192679.3132,
+    "close_date": "2026-12-01T09:43:12.679313+00:00",
+    "close_profit": -0.303815,
+    "profit_abs": -7.5954,
+    "exit_reason": "stop_loss",
+    "orders": [
+     {
+      "status": "closed",
+      "filled": 7439.8783431093325
+     },
+     {
+      "status": "closed",
+      "filled": 7439.8783431093325
+     }
+    ]
    }
   ],
   "equity": [
@@ -9761,9 +9764,86 @@
    [
     1796116996,
     117.38
+   ],
+   [
+    1796118195,
+    110.64
    ]
   ],
   "checks": [
+   {
+    "ts": 1796118195.3194711,
+    "gate": "check_launch",
+    "inputs": {
+     "mint": "7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump",
+     "symbol": "xoxa",
+     "dex": "pumpswap",
+     "price": 8.433e-05,
+     "liquidity": 20189.95,
+     "fdv": 84156,
+     "vol_h1": 78572.13,
+     "buys_h1": 1798,
+     "sells_h1": 1310,
+     "chg_h1": -48.58,
+     "chg_h6": 176,
+     "age_h": 3.4535220314396753,
+     "url": "https://dexscreener.com/solana/enygsnvptoiwtjvzcm8gpbwqqngdtqjevvr16vzsxdkv",
+     "mint_authority": false,
+     "freeze_authority": false,
+     "rug_score": 0,
+     "lp_locked_pct": null,
+     "rug_danger": []
+    },
+    "choice": "reject",
+    "probabilities": {
+     "reject": 0.965,
+     "verify_more": 0.018,
+     "accept": 0.018
+    },
+    "confidence": 0.965,
+    "reasons": [
+     "liquidity $20,190 < $25,000"
+    ],
+    "score": null
+   },
+   {
+    "ts": 1796118195.3192935,
+    "gate": "check_launch",
+    "inputs": {
+     "mint": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
+     "symbol": "GROKTIMUS",
+     "dex": "pumpswap",
+     "price": 0.001129,
+     "liquidity": 83003.26,
+     "fdv": 1129030,
+     "vol_h1": 55942.2,
+     "buys_h1": 7160,
+     "sells_h1": 2252,
+     "chg_h1": 9.62,
+     "chg_h6": -34.85,
+     "age_h": 35.351577586995234,
+     "url": "https://dexscreener.com/solana/2ubbthuhap2oqd9619skz3nqcfxwsflqyn4mopnyqzjf",
+     "mint_authority": false,
+     "freeze_authority": false,
+     "rug_score": 1,
+     "lp_locked_pct": 100,
+     "rug_danger": []
+    },
+    "choice": "accept",
+    "probabilities": {
+     "verify_more": 0.245,
+     "reject": 0.09,
+     "accept": 0.665
+    },
+    "confidence": 0.665,
+    "reasons": [
+     "liquidity $83,003",
+     "1h volume 0.7x liquidity",
+     "buyers 7160 vs sellers 2252",
+     "LP 100% locked"
+    ],
+    "score": 4.0
+   },
    {
     "ts": 1796116996.1456575,
     "gate": "check_launch",
@@ -11137,77 +11217,6 @@
      "liquidity $19,872 < $25,000"
     ],
     "score": null
-   },
-   {
-    "ts": 1796091521.2386315,
-    "gate": "check_launch",
-    "inputs": {
-     "mint": "4NgxkTkpWMa6rztKpdRLGNsRBbNyxx12kn97MvPwpump",
-     "symbol": "ELBOCA",
-     "dex": "pumpswap",
-     "price": 9.029e-05,
-     "liquidity": 20432.15,
-     "fdv": 90292,
-     "vol_h1": 5905.74,
-     "buys_h1": 605,
-     "sells_h1": 56,
-     "chg_h1": 18.14,
-     "chg_h6": 197,
-     "age_h": 2.6492799786726633,
-     "url": "https://dexscreener.com/solana/ese6r8gxsyy2wzqh25uusdw2bkjwcrek7agmiergtehm",
-     "mint_authority": false,
-     "freeze_authority": false,
-     "rug_score": 0,
-     "lp_locked_pct": null,
-     "rug_danger": []
-    },
-    "choice": "reject",
-    "probabilities": {
-     "reject": 0.965,
-     "verify_more": 0.018,
-     "accept": 0.018
-    },
-    "confidence": 0.965,
-    "reasons": [
-     "liquidity $20,432 < $25,000"
-    ],
-    "score": null
-   },
-   {
-    "ts": 1796091521.2385445,
-    "gate": "check_launch",
-    "inputs": {
-     "mint": "2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX",
-     "symbol": "BOPZOP",
-     "dex": "meteora",
-     "price": 0.0001134,
-     "liquidity": 29670.65,
-     "fdv": 113419,
-     "vol_h1": 6103.3,
-     "buys_h1": 47,
-     "sells_h1": 26,
-     "chg_h1": -2.46,
-     "chg_h6": -20.11,
-     "age_h": 35.29955775645044,
-     "url": "https://dexscreener.com/solana/4vumd27emzxk9lek8d6dr25z7zhgnwfqveodwgenrbuc",
-     "mint_authority": false,
-     "freeze_authority": false,
-     "rug_score": 1,
-     "lp_locked_pct": 97.48970536203976,
-     "rug_danger": []
-    },
-    "choice": "reject",
-    "probabilities": {
-     "verify_more": 0.245,
-     "reject": 0.665,
-     "accept": 0.09
-    },
-    "confidence": 0.665,
-    "reasons": [
-     "buyers 47 vs sellers 26",
-     "LP 97% locked"
-    ],
-    "score": 2.0
    }
   ],
   "watching": 95,
@@ -11424,7 +11433,7 @@
    }
   ],
   "stats": {
-   "trades": 272,
+   "trades": 273,
    "wins": 78,
    "best": 2.719982,
    "worst": -0.9989
