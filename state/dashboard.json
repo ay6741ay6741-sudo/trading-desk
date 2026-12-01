@@ -1,5 +1,5 @@
 {
- "updated": 1796101251.2315316,
+ "updated": 1796102461.260597,
  "limits": {
   "pairs": [
    "BONK/USD",
@@ -44,7 +44,7 @@
   ]
  },
  "wallet": 984.6237515301808,
- "equity_now": 985.9681138078746,
+ "equity_now": 985.9407675724416,
  "open": [
   {
    "trade_id": 15,
@@ -2735,58 +2735,62 @@
   [
    1796101244,
    985.97
+  ],
+  [
+   1796102453,
+   985.94
   ]
  ],
  "scout": {
-  "ts": 1796101237.6504471,
+  "ts": 1796102440.6082234,
   "pairs": {
    "BONK/USD": {
-    "last": 2.21e-06,
-    "change_24h": 0.0625,
+    "last": 2.19e-06,
+    "change_24h": 0.05288461538461542,
     "funding": 0.0001,
-    "open_interest": 548658400000.0
+    "open_interest": 546940800000.0
    },
    "WIF/USD": {
-    "last": 0.14059,
-    "change_24h": 0.01898963542799148,
+    "last": 0.14053,
+    "change_24h": 0.018924013921113758,
     "funding": 5e-05,
-    "open_interest": 24863840.0
+    "open_interest": 24802127.0
    },
    "POPCAT/USD": {
-    "last": 0.02824,
-    "change_24h": 0.03443223443223453,
+    "last": 0.02832,
+    "change_24h": 0.03282275711159732,
     "funding": 5e-05,
-    "open_interest": 9215190.0
+    "open_interest": 9225460.0
    },
    "PENGU/USD": {
-    "last": 0.004548,
-    "change_24h": 0.047443574389682164,
+    "last": 0.004538,
+    "change_24h": 0.0461041954817889,
     "funding": 5e-05,
-    "open_interest": 1074738100.0
+    "open_interest": 1070036800.0
    },
    "TRUMP/USD": {
-    "last": 0.7825,
-    "change_24h": 0.09917123191459476,
-    "funding": -9.36388596696e-05,
-    "open_interest": 15256310.6
+    "last": 0.7847,
+    "change_24h": 0.11084371460928644,
+    "funding": -9.95616233551e-05,
+    "open_interest": 15144537.5
    },
    "FARTCOIN/USD": {
-    "last": 0.08585,
-    "change_24h": 0.08246122809229584,
+    "last": 0.08536,
+    "change_24h": 0.08091680384956312,
     "funding": 5e-05,
-    "open_interest": 20357095.0
+    "open_interest": 20351912.0
    },
    "PNUT/USD": {
-    "last": 0.02841,
-    "change_24h": 0.09185242121445047,
+    "last": 0.02856,
+    "change_24h": 0.09761721752498076,
     "funding": 5e-05,
-    "open_interest": 36039960.0
+    "open_interest": 36232660.0
    },
    "MOODENG/USD": {
-    "last": 0.029466,
-    "change_24h": 0.03483880030905384,
+    "last": 0.029376,
+    "change_24h": 0.0316780220552082,
     "funding": 5e-05,
-    "open_interest": 30685920.0
+    "open_interest": 30692830.0
    }
   }
  },
@@ -3911,7 +3915,7 @@
  "reports": [
   {
    "day": "2026-12-01",
-   "text": "## 00:00 desk run\n- signal PNUT/USD long @ 0.02839: **reject** (79%) - volume 1.64x 20-day avg, against trend, funding neutral 0.0050%\n\n"
+   "text": "## 00:00 desk run\n- signal PNUT/USD long @ 0.02839: **reject** (79%) - volume 1.64x 20-day avg, against trend, funding neutral 0.0050%\n\n## 00:21 launch desk\n- launch ELBOCA (5.7h old, liq $28,526): **accept** (66%) - 1h volume 0.9x liquidity, buyers 2608 vs sellers 641, momentum +22% 1h, LP 100% locked\n\n"
   },
   {
    "day": "2026-11-30",
@@ -3944,7 +3948,7 @@
    "paper_only": true
   },
   "wallet": 23.3569794413173,
-  "equity_now": 129.2553216245482,
+  "equity_now": 118.4768098322551,
   "open": [
    {
     "trade_id": 264,
@@ -3960,8 +3964,8 @@
     "entry_liquidity": 142056.8,
     "stop": 0.0025202025,
     "target": 0.005040405,
-    "last_price": 0.004158,
-    "last_liquidity": 163335.63
+    "last_price": 0.003726,
+    "last_liquidity": 154558.33
    },
    {
     "trade_id": 269,
@@ -3977,8 +3981,8 @@
     "entry_liquidity": 103594.49,
     "stop": 0.0013816800000000001,
     "target": 0.0027633600000000003,
-    "last_price": 0.001726,
-    "last_liquidity": 102100.93
+    "last_price": 0.001478,
+    "last_liquidity": 94445.21
    },
    {
     "trade_id": 273,
@@ -3994,8 +3998,8 @@
     "entry_liquidity": 63887.25,
     "stop": 0.00039132450000000003,
     "target": 0.0007826490000000001,
-    "last_price": 0.0005406,
-    "last_liquidity": 65500.72
+    "last_price": 0.0004833,
+    "last_liquidity": 61879.73
    },
    {
     "trade_id": 275,
@@ -4011,8 +4015,8 @@
     "entry_liquidity": 73859.56,
     "stop": 0.0007392442500000001,
     "target": 0.0014784885000000002,
-    "last_price": 0.001053,
-    "last_liquidity": 77039.42
+    "last_price": 0.0009914,
+    "last_liquidity": 74746.96
    }
   ],
   "closed": [
@@ -9657,9 +9661,48 @@
    [
     1796101251,
     129.26
+   ],
+   [
+    1796102461,
+    118.48
    ]
   ],
   "checks": [
+   {
+    "ts": 1796102461.256384,
+    "gate": "check_launch",
+    "inputs": {
+     "mint": "6dsryDSxzioGoqnPqqbJeqqF3dDk5DpzqsFnntujpump",
+     "symbol": "KRUSTY",
+     "dex": "pumpswap",
+     "price": 0.0003018,
+     "liquidity": 44800.75,
+     "fdv": 301277,
+     "vol_h1": 604582.24,
+     "buys_h1": 5093,
+     "sells_h1": 5485,
+     "chg_h1": 894,
+     "chg_h6": 894,
+     "age_h": 0.12996303644445206,
+     "url": "https://dexscreener.com/solana/hnrzotjtolpqnrmfqx7rmnyspar9v1lqsdycgijmbp4c",
+     "mint_authority": false,
+     "freeze_authority": false,
+     "rug_score": 1,
+     "lp_locked_pct": 71.81676559092173,
+     "rug_danger": []
+    },
+    "choice": "verify_more",
+    "probabilities": {
+     "reject": 0.018,
+     "verify_more": 0.965,
+     "accept": 0.018
+    },
+    "confidence": 0.965,
+    "reasons": [
+     "only 8 min old, watching"
+    ],
+    "score": null
+   },
    {
     "ts": 1796101251.2255492,
     "gate": "check_launch",
@@ -11070,47 +11113,9 @@
      "LP 100% locked"
     ],
     "score": 4.0
-   },
-   {
-    "ts": 1796085473.7323556,
-    "gate": "check_launch",
-    "inputs": {
-     "mint": "7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump",
-     "symbol": "Winston",
-     "dex": "pumpswap",
-     "price": 0.0002519,
-     "liquidity": 36864.65,
-     "fdv": 251896,
-     "vol_h1": 244991.94,
-     "buys_h1": 15189,
-     "sells_h1": 3645,
-     "chg_h1": 77.06,
-     "chg_h6": 173,
-     "age_h": 1.7431798725657992,
-     "url": "https://dexscreener.com/solana/4iuav4pkic2hbrcvvpjbavkirffyeqe7fdnnzuxaxpp9",
-     "mint_authority": false,
-     "freeze_authority": false,
-     "rug_score": 65,
-     "lp_locked_pct": 100,
-     "rug_danger": [
-      "Creator history of rugged tokens"
-     ]
-    },
-    "choice": "reject",
-    "probabilities": {
-     "reject": 0.965,
-     "verify_more": 0.018,
-     "accept": 0.018
-    },
-    "confidence": 0.965,
-    "reasons": [
-     "RugCheck danger: Creator history of rugged tokens"
-    ],
-    "score": null,
-    "final": true
    }
   ],
-  "watching": 93,
+  "watching": 94,
   "graded": [
    {
     "ts": 1796101244.5907502,
