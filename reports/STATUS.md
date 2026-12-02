@@ -1,12 +1,12 @@
 # Paper desk status
-Updated 2026-12-02 15:50 (New York). Paper money only.
+Updated 2026-12-02 16:11 (New York). Paper money only.
 
 Wallet: **$982.43** (-17.57 USD, -1.76%) - 15 closed trades, 2 wins
 
 ## Open trades
-- #15 POPCAT/USD long @ 0.02723, now 0.02825 (+3.75%), stop 0.0250516, target 0.0315868
-- #17 MOODENG/USD long @ 0.02939, now 0.029325 (-0.22%), stop 0.0270388, target 0.0340924
-- #18 PNUT/USD long @ 0.02913, now 0.02936 (+0.79%), stop 0.0267996, target 0.0337908
+- #15 POPCAT/USD long @ 0.02723, now 0.02796 (+2.68%), stop 0.0250516, target 0.0315868
+- #17 MOODENG/USD long @ 0.02939, now 0.029163 (-0.77%), stop 0.0270388, target 0.0340924
+- #18 PNUT/USD long @ 0.02913, now 0.02937 (+0.82%), stop 0.0267996, target 0.0337908
 
 ## Last 10 closed
 - #16 WIF/USD long 2026-12-02T02:00: exit_signal, -4.38%
